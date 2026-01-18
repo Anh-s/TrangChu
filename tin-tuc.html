@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Tin tức thú cưng – PetHome</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Tin tức, kiến thức và kinh nghiệm chăm sóc thú cưng từ PetHome.">
+
+<link rel="icon" href="assets/images/favicon.png">
+<link rel="stylesheet" href="tin-tuc.css">
+<link rel="stylesheet" href="tin-tuc.html">
+</head>
+
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header">
+  <nav class="nav-bar">
+
+    <!-- MENU TRÁI -->
+    <ul class="menu left">
+      <li><a class="nav-item" href="index.html">🐾 Trang chủ</a></li>
+
+      <li class="dropdown">
+        <a class="nav-item " href="san-pham.html">🐾 Sản phẩm</a>
+        <ul class="submenu">
+          <li><a href="#">Phụ kiện cho chó</a></li>
+          <li><a href="#">Phụ kiện cho mèo</a></li>
+          <li><a href="#">Thức ăn cho chó</a></li>
+          <li><a href="#">Thức ăn cho mèo</a></li>
+          <li><a href="#">Thức ăn cho Hamster</a></li>
+        </ul>
+      </li>
+
+      <li><a class="nav-item " href="bang-gia.html">🐾 Bảng giá</a></li>
+    </ul>
+
+    <!-- LOGO GIỮA -->
+    <div class="logo">
+      <img src="https://sf-static.upanhlaylink.com/img/image_20260107fbb8f1a61b9bf169a10b05d1d2cc2b61.jpg" alt="PetHome">
+    </div>
+
+    <!-- MENU PHẢI -->
+    <ul class="menu right">
+      <li class="dropdown">
+        <a class="nav-item" href="danh-muc.html">🐾 Danh mục</a>
+        <ul class="submenu">
+          <li><a href="#">Dịch vụ thú y</a></li>
+          <li><a href="#">Chuyên khoa tiêu biểu</a></li>
+          <li><a href="#">Máy móc trang thiết bị</a></li>
+        </ul>
+      </li>
+
+      <li><a class="nav-item active" href="tin-tuc.html">🐾 Tin tức mới</a></li>
+
+      <li class="dropdown small">
+        <a class="nav-item" href="lien-he.html">🐾 Liên hệ</a>
+        <ul class="submenu">
+          <li><a href="#">📅 Đặt lịch</a></li>
+        </ul>
+      </li>
+    </ul>
+    <!-- ICON GÓC PHẢI -->
+  <div class="nav-icons">
+    <a href="#" class="nav-icon">🔍</a>
+
+    <a href="javascript:void(0)" class="nav-icon" onclick="openAuth()">👤</a>
+<!-- GIỎ HÀNG DROPDOWN -->
+<div class="cart-wrapper">
+  <div class="nav-icon cart" onclick="toggleCart()">
+    🛒 <span class="cart-count">0</span>
+  </div>
+
+  <div class="cart-dropdown" id="cartDropdown">
+    <h4>Giỏ hàng</h4>
+    <div id="cartItems"></div>
+    <p class="empty-cart">Chưa có sản phẩm</p>
+
+    <div class="cart-footer">
+      <p>Tổng: <span id="cartTotal">0₫</span></p>
+      <button id="checkoutBtn" onclick="checkout()">Thanh toán</button>
+    </div>
+  </div>
+
+  </nav>
+</header>
+
+<!-- ===== MAIN ===== -->
+<main id="main">
+
+<!-- ===== PAGE TITLE ===== -->
+<section class="page-title">
+  <div class="container">
+    <h1>Tin tức & Kiến thức thú cưng</h1>
+    <p>Cập nhật những thông tin hữu ích từ PetHome</p>
+  </div>
+</section>
+
+<!-- ===== ARTICLE LIST ===== -->
+<section class="news-list">
+  <div class="container">
+
+    <article class="news-item">
+      <img src="anh12.png" alt="Chăm sóc chó mùa nóng">
+      <h2>Cách chăm sóc chó trong mùa nóng</h2>
+      <p>
+        Mùa hè với nhiệt độ cao có thể ảnh hưởng xấu đến sức khỏe của chó.
+        PetHome chia sẻ những lưu ý quan trọng giúp thú cưng luôn khỏe mạnh.
+      </p>
+      <a href="#" class="read-more">Xem chi tiết</a>
+    </article>
+
+    <article class="news-item">
+      <img src="anh13.png" alt="Nuôi mèo trong nhà">
+      <h2>Những điều cần biết khi nuôi mèo trong nhà</h2>
+      <p>
+        Nuôi mèo trong nhà cần chú ý đến chế độ ăn uống, vệ sinh và không gian
+        sinh hoạt để mèo phát triển toàn diện.
+      </p>
+      <a href="#" class="read-more">Xem chi tiết</a>
+    </article>
+
+    <article class="news-item">
+      <img src="https://alopet.vn/wp-content/uploads/2025/11/khach-san-thu-cung-1-1024x768.jpg" alt="Chăm sóc hamster">
+      <h2>Hướng dẫn chăm sóc hamster đúng cách</h2>
+      <p>
+        Hamster là thú cưng nhỏ nhưng cần chế độ chăm sóc đặc biệt.
+        PetHome hướng dẫn cách nuôi hamster khỏe mạnh.
+      </p>
+      <a href="#" class="read-more">Xem chi tiết</a>
+    </article>
+    <article class="news-item">
+  <img src="https://2vet.vn/wp-content/uploads/2024/08/Thiet-ke-chua-co-ten-34-800x671.png" alt="Tiêm phòng cho chó mèo">
+  <h2>Lịch tiêm phòng quan trọng cho chó mèo</h2>
+  <p>
+    Tiêm phòng đúng lịch giúp phòng tránh các bệnh nguy hiểm như Care, Parvo, Dại.
+    PetHome tổng hợp lịch tiêm chuẩn cho thú cưng.
+  </p>
+  <a href="#" class="read-more">Xem chi tiết</a>
+</article>
+
+<article class="news-item">
+  <img src="https://tse4.mm.bing.net/th/id/OIP.2XKbVoPg3VImYwTc-_dWQwHaE5?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Dinh dưỡng cho thú cưng">
+  <h2>Dinh dưỡng đúng cách cho thú cưng theo độ tuổi</h2>
+  <p>
+    Mỗi giai đoạn phát triển, thú cưng cần chế độ dinh dưỡng khác nhau
+    để đảm bảo sức khỏe và tuổi thọ.
+  </p>
+  <a href="#" class="read-more">Xem chi tiết</a>
+</article>
+
+<article class="news-item">
+  <img src="https://tse4.mm.bing.net/th/id/OIP.R1D73YPYXIeV6uoPSKdggAHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Chăm sóc răng miệng thú cưng">
+  <h2>Vì sao cần chăm sóc răng miệng cho thú cưng?</h2>
+  <p>
+    Vệ sinh răng miệng giúp ngăn ngừa viêm nướu, hôi miệng
+    và các bệnh ảnh hưởng đến nội tạng.
+  </p>
+  <a href="#" class="read-more">Xem chi tiết</a>
+</article>
+
+<article class="news-item">
+  <img src="https://tse1.explicit.bing.net/th/id/OIP.0SlddXAzKlHYpL60T-D4sgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Chó mèo bị stress">
+  <h2>Dấu hiệu thú cưng bị stress và cách xử lý</h2>
+  <p>
+    Thay đổi môi trường, thiếu vận động có thể khiến thú cưng stress.
+    Nhận biết sớm giúp cải thiện tinh thần cho bé.
+  </p>
+  <a href="#" class="read-more">Xem chi tiết</a>
+</article>
+
+<article class="news-item">
+  <img src="https://asiapata.com/wp-content/uploads/2024/09/benh-thu-cung.jpg" alt="Phòng bệnh cho thú cưng">
+  <h2>Những bệnh thường gặp ở thú cưng và cách phòng tránh</h2>
+  <p>
+    Các bệnh về da, tiêu hóa, hô hấp rất phổ biến.
+    Chủ nuôi cần biết cách phòng tránh hiệu quả.
+  </p>
+  <a href="#" class="read-more">Xem chi tiết</a>
+</article>
+
+<article class="news-item">
+  <img src="https://kimipet.vn/wp-content/uploads/2019/01/4-cach-huan-luyen-cho-1-2-800x513.jpg" alt="Huấn luyện thú cưng">
+  <h2>Mẹo huấn luyện thú cưng nghe lời tại nhà</h2>
+  <p>
+    Áp dụng phương pháp huấn luyện tích cực giúp thú cưng
+    ngoan ngoãn và gắn bó hơn với chủ.
+  </p>
+  <a href="#" class="read-more">Xem chi tiết</a>
+</article>
+
+
+  </div>
+</section>
+
+</main>
+
+
+<!-- ================= FOOTER BANNER CAM ================= -->
+<section class="footer-orange">
+  <div class="footer-inner">
+
+    <!-- ICON -->
+    <div class="footer-logo">
+      <img src="https://sf-static.upanhlaylink.com/img/image_20260107fbb8f1a61b9bf169a10b05d1d2cc2b61.jpg" alt="Alopet">
+    </div>
+
+    <!-- CONTENT -->
+    <h2 class="footer-title">PetHome</h2>
+
+    <p class="footer-desc">
+      Dịch vụ spa, khách sạn, thú y và chăm sóc thú cưng chuyên nghiệp tại Hà Đông.
+    </p>
+
+    <p class="footer-hotline">
+      📞 Hotline / Zalo: <strong>0374626633</strong>
+    </p>
+
+    <div class="footer-address">
+      <p><strong>📍 Địa chỉ hệ thống:</strong></p>
+      <p>Cơ sở: Parkcity Hà Đông, Hà Nội</p>
+    </div>
+
+    <div class="footer-time">
+      <p><strong>⏰ Giờ làm việc:</strong></p>
+      <p>Từ Thứ 2 đến Chủ Nhật</p>
+      <p>Sáng: 8h30 – 12h | Chiều: 14h – 21h</p>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>

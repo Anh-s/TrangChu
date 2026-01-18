@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Sản phẩm cho thú cưng – PetHome</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="PetHome cung cấp phụ kiện và thức ăn cho chó, mèo, hamster, chim – chính hãng, chất lượng cao.">
+
+<link rel="icon" href="assets/images/favicon.png">
+
+<!-- CSS DÙNG CHUNG -->
+<link rel="stylesheet" href="assets.css">
+
+<!-- CSS RIÊNG TRANG SẢN PHẨM -->
+<link rel="stylesheet" href="san-pham.css">
+</head>
+
+
+
+<body>
+
+<!-- ===== HEADER / MENU (GIỐNG INDEX) ===== -->
+<header class="header">
+  <nav class="nav-bar">
+
+    <!-- MENU TRÁI -->
+    <ul class="menu left">
+      <li><a class="nav-item" href="index.html">🐾 Trang chủ</a></li>
+
+      <li class="dropdown">
+        <a class="nav-item active" href="san-pham.html">🐾 Sản phẩm</a>
+        <!--<ul class="submenu">
+          <li><a href="#">Phụ kiện cho chó</a></li>
+          <li><a href="#">Phụ kiện cho mèo</a></li>
+          <li><a href="#">Thức ăn cho chó</a></li>
+          <li><a href="#">Thức ăn cho mèo</a></li>
+          <li><a href="#">Thức ăn cho Hamster</a></li>
+        </ul>-->
+      </li>
+
+      <li><a class="nav-item" href="bang-gia.html">🐾 Bảng giá</a></li>
+    </ul>
+
+    <!-- LOGO GIỮA -->
+    <div class="logo">
+      <img src="https://sf-static.upanhlaylink.com/img/image_20260107fbb8f1a61b9bf169a10b05d1d2cc2b61.jpg" alt="PetHome">
+    </div>
+
+    <!-- MENU PHẢI -->
+    <ul class="menu right">
+      <li class="dropdown">
+        <a class="nav-item" href="danh-muc.html">🐾 Danh mục</a>
+        <ul class="submenu">
+          <li><a href="#">Dịch vụ thú y</a></li>
+          <li><a href="#">Chuyên khoa tiêu biểu</a></li>
+          <li><a href="#">Máy móc trang thiết bị</a></li>
+        </ul>
+      </li>
+
+      <li><a class="nav-item" href="tin-tuc.html">🐾 Tin tức mới</a></li>
+
+      <li class="dropdown small">
+        <a class="nav-item" href="lien-he.html">🐾 Liên hệ</a>
+        <ul class="submenu">
+          <li><a href="#">📅 Đặt lịch</a></li>
+        </ul>
+      </li>
+    </ul>
+
+  </nav>
+
+  <!-- ICON GÓC PHẢI -->
+  <div class="nav-icons">
+    <a href="#" class="nav-icon">🔍</a>
+
+    <a href="javascript:void(0)" class="nav-icon" onclick="openAuth()">👤</a>
+<!-- GIỎ HÀNG DROPDOWN -->
+<div class="cart-wrapper">
+  <div class="nav-icon cart" onclick="toggleCart()">
+    🛒 <span class="cart-count">0</span>
+  </div>
+
+  <div class="cart-dropdown" id="cartDropdown">
+    <h4>Giỏ hàng</h4>
+    <div id="cartItems"></div>
+    <p class="empty-cart">Chưa có sản phẩm</p>
+
+    <div class="cart-footer">
+      <p>Tổng: <span id="cartTotal">0₫</span></p>
+      <button id="checkoutBtn" onclick="checkout()">Thanh toán</button>
+    </div>
+  </div>
+</div>
+
+</header>
+
+
+<!-- ===== MAIN ===== -->
+<main id="main">
+
+<section class="product-page">
+  <div class="container product-page-container">
+    
+    <!-- CỘT TRÁI – DANH MỤC SẢN PHẨM -->
+    <aside class="product-sidebar">
+      <h3>Danh mục sản phẩm</h3>
+      <ul class="product-categories">
+        <li class="active" data-category="dog-accessories">Phụ kiện cho chó</li>
+        <li data-category="cat-accessories">Phụ kiện cho mèo</li>
+        <li data-category="dog-food">Thức ăn cho chó</li>
+        <li data-category="cat-food">Thức ăn cho mèo</li>
+        <li data-category="hamster-food">Thức ăn cho Hamster</li>
+        <li data-category="bird-food">Thức ăn cho chim</li>
+      </ul>
+    </aside>
+
+    <!-- CỘT PHẢI – SẢN PHẨM -->
+    <div class="product-content">
+
+      <!-- Phụ kiện chó -->
+      <div class="product-grid active" data-category="dog-accessories">
+  <!-- Trang 1 -->
+  <div class="product-page-items" data-page="1">
+    <div class="product-item">
+      <img src="https://down-vn.img.susercontent.com/file/151358d0252d7a11b3fbd6ede94ee50b" alt="Vòng cổ chó" class="product-img">
+      <h3>Vòng cổ chó</h3>
+      <p>Dùng để gắn tên, dẫn dắt chó khi đi dạo</p>
+      <span class="price">120.000₫</span>
+      
+    </div>
+    <div class="product-item">
+      <img src="https://sieupet.com/sites/default/files/pictures/images/3072772155_49960053-1024x1024.jpg" alt="Dây dắt chó">
+      <h3>Dây dắt chó</h3>
+      <p>Giữ chó an toàn khi đi chơi hoặc huấn luyện</p>
+      <span class="price">150.000₫</span>
+    </div>
+    <div class="product-item">
+      <img src="https://beetico.com/wp-content/uploads/2020/06/yem-cho-meo-2.jpg" alt="Yếm chó">
+      <h3>Yếm chó</h3>
+      <p>Bảo vệ ngực chó, tiện khi đi xe hoặc dắt đi ngoài</p>
+      <span class="price">80.000₫</span>
+    </div>
+    <div class="product-item">
+      <img src="https://salt.tikicdn.com/cache/w1200/ts/product/9b/28/2c/6a2ccc3d8ec9ca07f09fc75529993dfa.jpg" alt="Bộ đồ mặc cho chó">
+      <h3>Bộ đồ mặc cho chó</h3>
+      <p>Giữ ấm và tạo phong cách thời trang cho chó</p>
+       <span class="price">200.000₫</span>
+    </div>
+    <div class="product-item">
+      <img src="https://tse1.explicit.bing.net/th/id/OIP.QwXsgICeHM4Lqot0xzNqnQHaE_?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Giường chó">
+      <h3>Giường chó</h3>
+      <p>Nơi ngủ êm ái, thoải mái cho chó</p>
+      <span class="price">300.000₫</span>
+    </div>
+    <div class="product-item">
+      <img src="https://tse3.mm.bing.net/th/id/OIP.WXDCAn97i2btjVM05yr1VwHaEo?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Khay ăn và uống">
+      <h3>Khay ăn và uống</h3>
+      <p>Chứa thức ăn và nước, dễ vệ sinh</p>
+      <span class="price">120.000₫</span>
+    </div>
+    <div class="product-item">
+      <img src="https://product.hstatic.net/200000264739/product/bat_chong_gu_3e3ee7858833416ca3fdb37bf5af0521.jpg" alt="Bát ăn thông minh">
+      <h3>Bát ăn thông minh</h3>
+      <p>Giúp chó ăn chậm, tránh đầy hơi</p>
+      <span class="price">180.000₫</span>
+    </div>
+    <div class="product-item">
+      <img src="https://vanchuyenchomeo.com/wp-content/uploads/2021/09/do-choi-cho-cho-con1.jpg" alt="Đồ chơi chó">
+      <h3>Đồ chơi chó</h3>
+      <p>Giải trí, giảm stress và hỗ trợ răng miệng</p>
+      <span class="price">90.000₫</span>
+    </div>
+    <div class="product-item">
+      <img src="https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lnjkbtb79tve3b" alt="Túi vận chuyển chó">
+      <h3>Túi vận chuyển chó</h3>
+      <p>Mang chó đi du lịch, đi xe an toàn</p>
+      <span class="price">450.000₫</span>
+    </div>
+    <div class="product-item">
+      <img src="https://sieupet.com/sites/default/files/pictures/images/may-say-long-cho-bs2400.jpg" alt="Máy sấy lông chó">
+      <h3>Máy sấy lông chó</h3>
+      <p>Sấy khô lông sau khi tắm</p>
+      <span class="price">850.000₫</span>
+    </div>
+    <div class="product-item">
+      <img src="https://cf.shopee.vn/file/ee3bfd8c148a50ba3b359b95468510a6" alt="Chuông gắn vòng cổ">
+      <h3>Chuông gắn vòng cổ</h3>
+      <p>Biết vị trí chó qua tiếng chuông</p>
+      <span class="price">60.000₫</span>
+    </div>
+    <div class="product-item">
+      <img src="https://cdn.tgdd.vn/Files/2021/04/17/1344165/5-loai-luoc-chai-long-cho-tot-nhat-ma-chu-nuoi-nao-cung-nen-co-202104171735107741.jpg" alt="Bàn chải lông">
+      <h3>Bàn chải lông</h3>
+      <p>Chải lông chó nhanh chóng, giảm rụng lông</p>
+      <span class="price">150.000₫</span>
+    </div>
+  </div>
+
+  <!-- Trang 2 -->
+  <div class="product-page-items" data-page="2" style="display:none;">
+    <div class="product-item"><img src="https://www.vietpet.net/wp-content/uploads/2018/09/binh-xit-duong-long-cho-cho-biosilk-therapy-detangling-and-shine.jpg" alt="Bình xịt dưỡng lông chó">
+      <h3>Bình xịt dưỡng lông chó</h3>
+    <p>Giữ lông mềm mượt và thơm</p>
+  <span class="price">150.000₫</span></div>
+    <div class="product-item"><img src="https://www.vietpet.net/wp-content/uploads/2019/06/bo-ve-sinh-rang-mieng-cho-cho-con-tropiclean-puppy-oral-care-kit.jpg" alt="Bộ dụng cụ vệ sinh răng chó">
+      <h3>Bộ dụng cụ vệ sinh răng chó</h3>
+      <p>Giữ răng khỏe mạnh, hơi thở thơm tho</p>
+    <span class="price">180.000₫</span></div>
+    <div class="product-item"><img src="https://cf.shopee.vn/file/98d8b6384737162d1f95f6de103ad736" alt="Đồ chơi nhồi bông">
+      <h3>Đồ chơi nhồi bông</h3>
+    <p>Cho chó cắn, ôm, giải trí</p>
+  <span class="price">100.000₫</span></div>
+    <div class="product-item"><img src="https://sieupet.com/sites/default/files/pictures/images/bo-dung-cu-cat-mong-cho.jpg" alt="Bộ dụng cụ cắt móng chó">
+      <h3>Bộ dụng cụ cắt móng chó</h3>
+    <p>Cắt móng an toàn, giữ chân chó khỏe</p>
+  <span class="price">120.000₫</span></div>
+    <div class="product-item"><img src="https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-ltn9cwdmm97191" alt="Bộ vệ sinh mắt chó">
+      <h3>Bộ vệ sinh mắt chó</h3>
+    <p>Ngăn nhiễm trùng và rỉ mắt</p>
+  <span class="price">90.000₫</span></div>
+  </div>
+
+  <!-- NÚT PHÂN TRANG ĐẶT DƯỚI CÙNG -->
+  <div class="pagination">
+    <button class="page-btn active" data-page="1">1</button>
+    <button class="page-btn" data-page="2">2</button>
+  </div>
+</div>
+
+
+<!--JAVA-->
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  const categoryItems = document.querySelectorAll(".product-categories li");
+  const productGrids = document.querySelectorAll(".product-grid");
+
+  // Chuyển danh mục
+  categoryItems.forEach(item => {
+    item.addEventListener("click", () => {
+      categoryItems.forEach(i => i.classList.remove("active"));
+      item.classList.add("active");
+
+      const category = item.getAttribute("data-category");
+      productGrids.forEach(grid => {
+        if (grid.getAttribute("data-category") === category) {
+          grid.classList.add("active");
+        } else {
+          grid.classList.remove("active");
+        }
+      });
+    });
+  });
+
+  // Phân trang
+  document.querySelectorAll(".pagination .page-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const parentGrid = btn.closest(".product-grid");
+      const page = btn.getAttribute("data-page");
+
+      parentGrid.querySelectorAll(".product-page-items").forEach(pageDiv => {
+        pageDiv.style.display = "none";
+      });
+
+      parentGrid.querySelector(`.product-page-items[data-page="${page}"]`).style.display = "grid";
+
+      parentGrid.querySelectorAll(".page-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+    });
+  });
+});
+</script>
+
+
+<!-- PHỤ KIỆN CHO MÈO -->
+<div class="product-grid" data-category="cat-accessories">
+  
+  <!-- Trang 1 -->
+  <div class="product-page-items" data-page="1">
+    <div class="product-item">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.40_0mES-aXlqhrbd0r_1GQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Đồ chơi chuột nhồi bông">
+      <h3>Đồ chơi chuột nhồi bông</h3>
+      <p>Giải trí và kích thích bản năng săn mồi</p>
+      <span class="price">80.000₫</span>
+    </div>
+    <div class="product-item">
+      <img src="https://down-vn.img.susercontent.com/file/vn-11134207-7qukw-lezo7zkpzuyy95" alt="Đồ chơi treo tường mèo">
+      <h3>Đồ chơi treo tường mèo</h3>
+      <p>Kích thích leo trèo và săn mồi</p>
+      <span class="price">150.000₫</span>
+    </div>
+    <div class="product-item">
+      <img src="https://kingbell.vn/wp-content/uploads/2022/10/May_cho_an_tu_dong_kingbell_model_PT03C6.jpg" alt="Máy cho ăn tự động">
+      <h3>Máy cho ăn tự động</h3>
+      <p>Cho mèo ăn đúng giờ, tiện chủ</p>
+      <span class="price">800.000₫</span>
+    </div>
+    <div class="product-item">
+      <img src="https://down-vn.img.susercontent.com/file/sg-11134201-7rbkg-lp98kux2112d09" alt="Bàn chải lông mèo">
+      <h3>Bàn chải lông mèo</h3>
+      <p>Chải lông, giảm rụng</p>
+      <span class="price">120.000₫</span>
+    </div>
+    <div class="product-item">
+      <img src="https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lt3aidffueo43a" alt="Nhà mèo đa tầng">
+      <h3>Nhà mèo đa tầng</h3>
+      <p>Nơi leo trèo, chơi và nghỉ ngơi</p>
+      <span class="price">1.200.000₫</span>
+    </div>
+    <div class="product-item">
+      <img src="https://cf.shopee.vn/file/b4e0970870fdaa4146c377790977fa25" alt="Đồ chơi gặm silicon">
+      <h3>Đồ chơi gặm silicon</h3>
+      <p>Giảm stress, giữ răng khỏe</p>
+      <span class="price">120.000₫</span>
+    </div>
+  </div>
+
+  <!-- Nếu chỉ 6 sản phẩm → không cần trang 2 -->
+  <!-- Nút phân trang -->
+  <div class="pagination">
+    <button class="page-btn active" data-page="1">1</button>
+  </div>
+</div>
+
+
+      <!-- THỨC ĂN CHO CHÓ -->
+<div class="product-grid" data-category="dog-food">
+  
+  <!-- Trang 1 -->
+  <div class="product-page-items" data-page="1">
+    <div class="product-item">
+      <img src="https://media.zooplus.com/bilder/1/252307_252308_pla_royalcanin_dog_medium_puppy_hs_01_1.jpg" alt="Royal Canin Puppy">
+      <h3>Royal Canin Puppy</h3>
+      <p>Hạt cho chó con tăng trưởng khỏe mạnh</p>
+      <span class="price">600.000₫/2kg</span>
+    </div>
+    <div class="product-item">
+      <img src="https://www.agline.com/wp-content/uploads/2019/08/hills-science-diet-adult-light-dry-dog-food.png" alt="Hill’s Science Diet Adult">
+      <h3>Hill’s Science Diet Adult</h3>
+      <p>Hỗ trợ hệ tiêu hóa và sức khỏe tổng thể</p>
+      <span class="price">580.000₫/2kg</span>
+    </div>
+    <div class="product-item">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.lJJcswNt1NAn-OikCznuAwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Pedigree Wet Dog Food">
+      <h3>Pedigree Wet Dog Food</h3>
+      <p>Thịt hầm, bổ sung dinh dưỡng</p>
+      <span class="price">40.000₫/100g</span>
+    </div>
+    <div class="product-item">
+      <img src="https://m.media-amazon.com/images/I/71c9My0FQ5L._AC_.jpg" alt="Pedigree Puppy Wet">
+      <h3>Pedigree Puppy Wet</h3>
+      <p>Thức ăn ướt cho chó con, giàu protein</p>
+      <span class="price">45.000₫/100g</span>
+    </div>
+    <div class="product-item">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.CQdUbgIFZzQumtfnJi_ZTgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Snack gà sấy khô">
+      <h3>Snack gà sấy khô</h3>
+      <p>Thưởng cho chó, bổ sung protein</p>
+      <span class="price">120.000₫/200g</span>
+    </div>
+    <div class="product-item">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.yEt0U0sDt_AQPHPGxp8f5wHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Snack hỗn hợp rau củ">
+      <h3>Snack hỗn hợp rau củ</h3>
+      <p>Thưởng ngon miệng, giàu chất xơ</p>
+      <span class="price">100.000₫/150g</span>
+    </div>
+  </div>
+
+  <!-- Trang 2 -->
+  <div class="product-page-items" data-page="2" style="display:none;">
+    <div class="product-item">
+      <img src="https://cdn.shopify.com/s/files/1/0036/1627/6544/products/orijen-dog-food-puppy-2x11.4kg.png?v=1680249213" alt="Orijen Puppy Dog">
+      <h3>Orijen Puppy Dog</h3>
+      <p>Hạt cao cấp giàu thịt tươi, protein tự nhiên</p>
+      <span class="price">900.000₫/2kg</span>
+    </div>
+    <div class="product-item">
+      <img src="https://cdn-content-oz2.storbie.com/images/eukanuba-puppy-large-breed-dry-dog-food-500-r225x.jpg?i=oQGJjB0pa_QKxG9mQEat_YEjDbY--jg3IXL4Q1CaCnQre4Yjeje16tn_2uguo0etCNvEU6wXNbP3wwhKNC-odkPZZzc1EmD1V9mv2WJVIAFzJwj0dlR-F5tJ08p7mg9cXMPnKvpn1h6eTTsuC9s7nzyFsLP58_UpOQl-VR3kw5bPcpt_db31ENN8n1oMwwKPmMrroTqrPwv8FGjeYa18HBtU6UPT5LYQn9BC59KZ_DgAFtk4dVPW8-pD3zVwarA5x7Ml4Yq-wqaUGrXODIqt-Q~~" alt="Eukanuba Puppy">
+      <h3>Eukanuba Puppy</h3>
+      <p>Dinh dưỡng cho chó con phát triển toàn diện</p>
+      <span class="price">680.000₫/2kg</span>
+    </div>
+  </div>
+
+  <!-- NÚT PHÂN TRANG DƯỚI CÙNG -->
+  <div class="pagination">
+    <button class="page-btn active" data-page="1">1</button>
+    <button class="page-btn" data-page="2">2</button>
+  </div>
+
+</div>
+
+
+      <!-- THỨC ĂN CHO MÈO -->
+<div class="product-grid" data-category="cat-food">
+  
+  <!-- Trang 1 -->
+  <div class="product-page-items" data-page="1">
+    <div class="product-item">
+      <img src="https://th.bing.com/th/id/R.30330c98c5d9c9e074483267dd42333e?rik=MZ4V2oSoKBuE0Q&pid=ImgRaw&r=0" alt="IAMS Kitten">
+      <h3>IAMS Kitten</h3>
+      <p>Hạt dinh dưỡng cho mèo con phát triển</p>
+      <span class="price">420.000₫/2kg</span>
+    </div>
+    <div class="product-item">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.6sBA9JT8iu8KS8IeDe6CpQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Acana Adult Cat">
+      <h3>Acana Adult Cat</h3>
+      <p>Hạt cao cấp giàu thịt tươi, protein tự nhiên</p>
+      <span class="price">850.000₫/2kg</span>
+    </div>
+    <div class="product-item">
+      <img src="https://petco.scene7.com/is/image/PETCO/658839-center-1" alt="Wellness Wet Cat Food">
+      <h3>Wellness Wet Cat Food</h3>
+      <p>Ngon miệng, cân đối dinh dưỡng</p>
+      <span class="price">80.000₫/85g</span>
+    </div>
+    <div class="product-item">
+      <img src="https://cf.shopee.vn/file/ce95a5b906011c44626ecd9ca91206b0" alt="Treat mèo vitamin & khoáng">
+      <h3>Treat mèo vitamin & khoáng</h3>
+      <p>Hỗ trợ sức khỏe tổng thể</p>
+      <span class="price">150.000₫/120g</span>
+    </div>
+    <div class="product-item">
+      <img src="https://th.bing.com/th/id/R.ea3867c7d08dc34cc586be2388fd97f7?rik=UMElwhZQjTU8nA&riu=http%3a%2f%2fwww.kohepets.com.sg%2fcdn%2fshop%2ffiles%2fpurina-one-adult-hairball-control-with-chicken-dry-cat-food.jpg%3fv%3d1700196353&ehk=Ob2xFRd1VfYQXi%2fikrAve8x64gKu7Ppdl4Pv4X2pFzs%3d&risl=&pid=ImgRaw&r=0" alt="Purina ONE Hairball Control">
+      <h3>Purina ONE Hairball Control</h3>
+      <p>Hỗ trợ tiêu hóa, giảm lông</p>
+      <span class="price">450.000₫/1.8kg</span>
+    </div>
+  </div>
+
+  <!-- NÚT PHÂN TRANG DƯỚI CÙNG -->
+  <div class="pagination">
+    <button class="page-btn active" data-page="1">1</button>
+  </div>
+
+</div>
+
+
+      <!-- THỨC ĂN CHO HAMSTER -->
+<div class="product-grid" data-category="hamster-food">
+
+  <!-- Trang 1 (12 sản phẩm) -->
+  <div class="product-page-items" data-page="1">
+    <div class="product-item">
+      <img src="https://mew.vn/wp-content/uploads/2022/01/thuc-an-hamster-tong-hop-1.jpeg" alt="Thức ăn hạt tổng hợp dành cho hamster">
+      <h3>Thức ăn hạt tổng hợp dành cho hamster</h3>
+      <p>Hỗn hợp hạt dinh dưỡng cơ bản</p>
+      <span class="price">110.000₫/500g</span>
+    </div>
+    <div class="product-item">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.RiOjub95TlpByJdPlDhHTwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Hạt hướng dương cho hamster">
+      <h3>Hạt hướng dương cho hamster</h3>
+      <p>Dinh dưỡng và dễ ăn</p>
+      <span class="price">90.000₫/200g</span>
+    </div>
+    <div class="product-item">
+      <img src="https://vn-test-11.slatic.net/p/0fd09b8423167632a13c79fd47c5d28f.jpg" alt="Thức ăn hạt bổ sung canxi">
+      <h3>Thức ăn hạt bổ sung canxi</h3>
+      <p>Hỗ trợ phát triển xương và răng</p>
+      <span class="price">140.000₫/400g</span>
+    </div>
+    <div class="product-item">
+      <img src="https://www.hamstermiendathua.vn/upload/product/62-5557.png" alt="Snack hỗn hợp hạt & trái cây">
+      <h3>Snack hỗn hợp hạt & trái cây</h3>
+      <p>Snack tổng hợp đa vị</p>
+      <span class="price">130.000₫/120g</span>
+    </div>
+    <div class="product-item">
+      <img src="https://down-ph.img.susercontent.com/file/id-11134207-7rasg-m4d4cf07x8qvfc" alt="Probiotic cho hamster">
+      <h3>Probiotic cho hamster</h3>
+      <p>Hỗ trợ tiêu hóa khỏe mạnh</p>
+      <span class="price">180.000₫/lọ 60g</span>
+    </div>
+    <div class="product-item">
+      <img src="https://bizweb.dktcdn.net/100/092/840/products/thuoc-calcium-phosphorus-bo-sung-canxi-cho-cho-hop-50v.jpg?v=1618555358047" alt="Canxi dạng viên nhai">
+      <h3>Canxi dạng viên nhai</h3>
+      <p>Bổ sung canxi và khoáng</p>
+      <span class="price">150.000₫/80g</span>
+    </div>
+    <div class="product-item">
+      <img src="https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/nap/nap29918/l/53.jpg" alt="Thanh nhai bổ sung vitamin">
+      <h3>Thanh nhai bổ sung vitamin</h3>
+      <p>Thưởng & bổ sung vitamin</p>
+      <span class="price">150.000₫/100g</span>
+    </div>
+    <div class="product-item">
+      <img src="https://cf.shopee.vn/file/8a33b163fbe5e633c699c38023f32a68" alt="Thức ăn hạt hữu cơ cho hamster">
+      <h3>Thức ăn hạt hữu cơ cho hamster</h3>
+      <p>Không hóa chất, nguyên liệu tự nhiên</p>
+      <span class="price">230.000₫/400g</span>
+    </div>
+    <div class="product-item">
+      <img src="https://www.petmart.vn/wp-content/uploads/2016/01/thuoc-bo-sung-vitamin-tong-hop-cho-cho-vegebrand-fruit-vitamin.jpg" alt="Vitamin C bổ sung cho hamster">
+      <h3>Vitamin C bổ sung cho hamster</h3>
+      <p>Tăng đề kháng</p>
+      <span class="price">180.000₫/60g</span>
+    </div>
+    <div class="product-item">
+      <img src="https://down-vn.img.susercontent.com/file/vn-11134207-7qukw-liwgif2kq9zg1b" alt="Tinh bột nghệ cho hamster">
+      <h3>Tinh bột nghệ cho hamster</h3>
+      <p>Chống viêm & hỗ trợ tiêu hóa</p>
+      <span class="price">180.000₫/50g</span>
+    </div>
+    <div class="product-item">
+      <img src="https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lxwe7pphxp0b63.webp" alt="Viên hỗ trợ hệ miễn dịch tổng hợp">
+      <h3>Viên hỗ trợ hệ miễn dịch tổng hợp</h3>
+      <p>Giúp tăng đề kháng</p>
+      <span class="price">200.000₫/70g</span>
+    </div>
+    <div class="product-item">
+      <img src="https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lo4lrgh8hbsncb" alt="Bổ sung taurine + lysine mix">
+      <h3>Bổ sung taurine + lysine mix</h3>
+      <p>Hỗ trợ tim & miễn dịch</p>
+      <span class="price">220.000₫/70g</span>
+    </div>
+  </div>
+
+  <!-- Trang 2 (3 sản phẩm còn lại) -->
+  <div class="product-page-items" data-page="2" style="display:none;">
+    <div class="product-item">
+      <img src="https://down-vn.img.susercontent.com/file/0076b582f3c4c116a3446670670c8632" alt="Set hạt cao cấp + snack quả sấy">
+      <h3>Set hạt cao cấp + snack quả sấy</h3>
+      <p>Dinh dưỡng cao cấp</p>
+      <span class="price">420.000₫/set</span>
+    </div>
+    <div class="product-item">
+      <img src="https://pettot.com/wp-content/uploads/2023/04/men2.jpg" alt="Set men tiêu hóa + enzyme">
+      <h3>Set men tiêu hóa + enzyme</h3>
+      <p>Tiêu hóa tối ưu</p>
+      <span class="price">390.000₫/set</span>
+    </div>
+    <div class="product-item">
+      <img src="https://tse3.mm.bing.net/th/id/OIP._ICVYiQqMre67Ei6OntGagHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Set toàn diện: hạt + snacks + bổ sung vitamin">
+      <h3>Set toàn diện: hạt + snacks + bổ sung vitamin</h3>
+      <p>Combo đầy đủ cho hamster</p>
+      <span class="price">550.000₫/set</span>
+    </div>
+  </div>
+
+  <!-- Nút phân trang dưới cùng -->
+  <div class="pagination">
+    <button class="page-btn active" data-page="1">1</button>
+    <button class="page-btn" data-page="2">2</button>
+  </div>
+
+</div>
+
+      <!-- THỨC ĂN CHO CHIM -->
+<div class="product-grid" data-category="bird-food">
+
+  <!-- Trang 1 (9 sản phẩm) -->
+  <div class="product-page-items" data-page="1">
+    <div class="product-item">
+      <img src="https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lld62jgz5pe0eb" alt="Hỗn hợp hạt hoa & hạt ngũ cốc">
+      <h3>Hỗn hợp hạt hoa & hạt ngũ cốc</h3>
+      <p>Giàu dinh dưỡng tự nhiên</p>
+      <span class="price">200.000₫/1kg</span>
+    </div>
+    <div class="product-item">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.oyZIgDZTXgO84m1HqJA8ogHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Canxi vỏ trứng nghiền cho chim">
+      <h3>Canxi vỏ trứng nghiền cho chim</h3>
+      <p>Bổ sung canxi cho xương/chim đẻ</p>
+      <span class="price">80.000₫/300g</span>
+    </div>
+    <div class="product-item">
+      <img src="https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-ll3eehz4remg4d" alt="Vitamin + khoáng chất cho chim">
+      <h3>Vitamin + khoáng chất cho chim</h3>
+      <p>Bổ sung dinh dưỡng thiết yếu</p>
+      <span class="price">200.000₫/100g</span>
+    </div>
+    <div class="product-item">
+      <img src="https://down-vn.img.susercontent.com/file/vn-11134207-7ras8-m5zz7dgtb7r712" alt="Bổ sung Electrolyte cho chim ">
+      <h3>Bổ sung Electrolyte cho chim</h3>
+      <p>Hỗ trợ bù nước & khoáng</p>
+      <span class="price">180.000₫/80g</span>
+    </div>
+    <div class="product-item">
+      <img src="https://th.bing.com/th/id/R.6a438635a8f3d71fb8210b1526a9c027?rik=nVszDBMbWd66wA&pid=ImgRaw&r=0" alt="Men tiêu hóa cho chim">
+      <h3>Men tiêu hóa cho chim</h3>
+      <p>Hỗ trợ đường ruột khỏe</p>
+      <span class="price">210.000₫/60g</span>
+    </div>
+    <div class="product-item">
+      <img src="https://iwsapi.vemedim.vn/vmd-web-mediafile/file/b2f12a9f-63f4-494f-87e8-0f0a513ff8b5?size=720" alt="Bổ sung vitamin A/E cho chim">
+      <h3>Bổ sung vitamin A/E cho chim</h3>
+      <p>Tăng đề kháng & thị lực</p>
+      <span class="price">220.000₫/60g</span>
+    </div>
+    <div class="product-item">
+      <img src="https://cf.shopee.vn/file/6dee1fd572debd501f05f190fd871122" alt="Snack rau củ sấy giòn">
+      <h3>Snack rau củ sấy giòn</h3>
+      <p>Chất xơ, vị hấp dẫn</p>
+      <span class="price">140.000₫/120g</span>
+    </div>
+    <div class="product-item">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.orLYDgstIjPYk3mg5V4AgwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Snack quinoa sấy mix">
+      <h3>Snack quinoa sấy mix</h3>
+      <p>Dinh dưỡng cao, nhẹ</p>
+      <span class="price">160.000₫/120g</span>
+    </div>
+    <div class="product-item">
+      <img src="https://www.petmart.vn/wp-content/uploads/2016/04/pate-cho-cho-vi-thit-ga-nuong-jerhigh-grilled-chicken.jpg" alt="Pate gà cho chim cảnh">
+      <h3>Pate gà cho chim cảnh</h3>
+      <p>Mềm ngon, dễ hấp thu</p>
+      <span class="price">50.000₫/85g</span>
+    </div>
+  </div>
+
+  <!-- Trang 2 (1 sản phẩm còn lại) -->
+  <div class="product-page-items" data-page="2" style="display:none;">
+    <div class="product-item">
+      <img src="https://down-vn.img.susercontent.com/file/vn-11134207-7ras8-m1c5ud75fjfg5f@resize_w900_nl.webp" alt="Snack bột yến mạch nướng">
+      <h3>Snack bột yến mạch nướng</h3>
+      <p>Giải trí và cung cấp năng lượng</p>
+      <span class="price">115.000₫/150g</span>
+    </div>
+  </div>
+
+  <!-- Nút phân trang dưới cùng -->
+  <div class="pagination">
+    <button class="page-btn active" data-page="1">1</button>
+    <button class="page-btn" data-page="2">2</button>
+  </div>
+
+</div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<script>
+// Hàm mở Modal và đổ dữ liệu
+document.querySelectorAll('.product-item').forEach(item => {
+  item.addEventListener('click', function() {
+    const name = this.querySelector('h3').innerText;
+    const desc = this.querySelector('p').innerText;
+    const price = this.querySelector('.price').innerText;
+    const imgSrc = this.querySelector('img').src;
+
+    // Đổ dữ liệu vào Modal
+    document.getElementById('modalName').innerText = name;
+    document.getElementById('modalDesc').innerText = desc;
+    document.getElementById('modalPrice').innerText = price;
+    document.getElementById('modalImg').src = imgSrc;
+    document.getElementById('modalQty').value = 1;
+
+    // Hiển thị Modal
+    document.getElementById('productQuickView').style.display = 'flex';
+  });
+});
+
+// Hàm đóng Modal
+function closeProductModal() {
+  document.getElementById('productQuickView').style.display = 'none';
+}
+
+// Đóng khi click ra ngoài vùng Modal
+window.onclick = function(event) {
+  const modal = document.getElementById('productQuickView');
+  if (event.target == modal) {
+    closeProductModal();
+  }
+}
+
+// Hàm thêm vào giỏ hàng từ Modal (kết nối với logic giỏ hàng có sẵn của bạn)
+function addToCartFromModal() {
+  const name = document.getElementById('modalName').innerText;
+  const price = document.getElementById('modalPrice').innerText;
+  const imgSrc = document.getElementById('modalImg').src;
+  const qty = document.getElementById('modalQty').value;
+
+  alert(`Đã thêm ${qty} sản phẩm ${name} vào giỏ hàng!`);
+  
+  // Bạn có thể gọi tiếp hàm updateCart() của bạn ở đây để cập nhật icon giỏ hàng
+  closeProductModal();
+}
+</script>
+<div id="productQuickView" class="quick-modal">
+  <div class="quick-content">
+    <span class="close-modal" onclick="closeProductModal()">×</span>
+    <div class="modal-body">
+      <img id="modalImg" src="" alt="">
+      <div class="modal-info">
+        <h2 id="modalName">Tên sản phẩm</h2>
+        <p id="modalDesc">Mô tả chi tiết sản phẩm sẽ hiển thị ở đây.</p>
+        <span id="modalPrice" class="price">0₫</span>
+        
+        <div class="quantity-wrapper">
+          <label>Số lượng:</label>
+          <input type="number" id="modalQty" value="1" min="1">
+        </div>
+        
+        <button class="add-cart-btn" onclick="addToCartFromModal()">Thêm vào giỏ hàng</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  const cartItemsContainer = document.getElementById("cartItems");
+  const cartCount = document.querySelector(".cart-count");
+  const emptyCartText = document.querySelector(".empty-cart");
+  const cartDropdown = document.getElementById("cartDropdown");
+
+  let cart = [];
+
+  // Hiển thị giỏ hàng khi click icon
+  const cartIcon = document.querySelector(".cart-wrapper .cart");
+  cartIcon.addEventListener("click", function() {
+    cartDropdown.style.display = cartDropdown.style.display === "flex" ? "none" : "flex";
+  });
+  function addToCartFromModal() {
+  const name = document.getElementById('modalName').innerText;
+  const priceText = document.getElementById('modalPrice').innerText;
+  const imgSrc = document.getElementById('modalImg').src;
+  const qty = parseInt(document.getElementById('modalQty').value);
+
+  // Chuyển giá tiền về số để tính toán
+  const price = parseInt(priceText.replace(/[^0-9]/g, ''));
+
+  addToCart(name, price, imgSrc, qty); // Gọi hàm thêm vào giỏ hàng
+  closeProductModal();
+}
+
+
+  // Hàm thêm sản phẩm
+  function addToCart(name, price, imgSrc, qty = 1) {
+  const index = cart.findIndex(item => item.name === name);
+  if(index !== -1) {
+    cart[index].qty += qty;
+  } else {
+    cart.push({name, price, imgSrc, qty});
+  }
+  updateCart();
+}
+ // Hàm xóa sản phẩm theo index
+  function removeFromCart(index) {
+    cart.splice(index, 1);
+    updateCart();
+  }
+
+function updateCart() {
+  cartItemsContainer.innerHTML = "";
+  let totalQty = 0;
+  let totalPrice = 0;
+
+  if(cart.length === 0){
+    emptyCartText.style.display = "block";
+  } else {
+    emptyCartText.style.display = "none";
+   cart.forEach((item, index) => {
+  totalQty += item.qty;
+  totalPrice += item.qty * item.price;
+
+  const div = document.createElement("div");
+  div.classList.add("cart-item");
+  div.innerHTML = `
+    <img src="${item.imgSrc}" alt="${item.name}">
+    <div class="cart-info">
+      <h5>${item.name}</h5>
+      <p>Giá: ${item.price.toLocaleString()}₫</p>
+      <p>Số lượng: ${item.qty}</p>
+    </div>
+    <button class="remove-btn" onclick="removeFromCart(${index})">❌</button>
+  `;
+  cartItemsContainer.appendChild(div);
+});
+  }
+
+  cartCount.innerText = totalQty;
+  document.getElementById("cartTotal").innerText = totalPrice.toLocaleString() + '₫';
+}
+
+  // Thanh toán
+function checkout() {
+  if(cart.length === 0) {
+    alert("Giỏ hàng đang trống!");
+    return;
+  }
+  alert(`Thanh toán thành công! Tổng: ${document.getElementById("cartTotal").innerText}`);
+  cart = [];
+  updateCart();
+  
+}
+
+document.addEventListener("DOMContentLoaded", function() {
+  const grids = document.querySelectorAll(".product-grid");
+
+  grids.forEach(grid => {
+    const pages = grid.querySelectorAll(".product-page-items");
+    const buttons = grid.querySelectorAll(".pagination .page-btn");
+
+    buttons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        const page = btn.getAttribute("data-page");
+        pages.forEach(p => p.style.display = 'none');
+        grid.querySelector(`.product-page-items[data-page="${page}"]`).style.display = 'grid';
+
+        buttons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
+  });
+});
+
+  // Thêm sản phẩm từ Modal
+  window.addToCartFromModal = function() {
+    const name = document.getElementById('modalName').innerText;
+    const priceText = document.getElementById('modalPrice').innerText.replace(/₫|\./g,'');
+    const price = parseInt(priceText);
+    const imgSrc = document.getElementById('modalImg').src;
+    const qty = parseInt(document.getElementById('modalQty').value);
+    addToCart(name, price, imgSrc, qty);
+    alert(`Đã thêm ${qty} sản phẩm ${name} vào giỏ hàng!`);
+    closeProductModal();
+  }
+});
+
+</script>
+
+
+
+<!-- JS nhúng trực tiếp -->
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  const categoryItems = document.querySelectorAll(".product-categories li");
+  const productGrids = document.querySelectorAll(".product-grid");
+
+  categoryItems.forEach(item => {
+    item.addEventListener("click", () => {
+      // Xóa active cũ
+      categoryItems.forEach(i => i.classList.remove("active"));
+      item.classList.add("active");
+
+      const category = item.getAttribute("data-category");
+      productGrids.forEach(grid => {
+        if (grid.getAttribute("data-category") === category) {
+          grid.classList.add("active");
+        } else {
+          grid.classList.remove("active");
+        }
+      });
+    });
+  });
+});
+</script>
+
+
+
+<!-- ================= FOOTER BANNER CAM ================= -->
+<section class="footer-orange">
+  <div class="footer-inner">
+
+    <!-- ICON -->
+    <div class="footer-logo">
+      <img src="https://sf-static.upanhlaylink.com/img/image_20260107fbb8f1a61b9bf169a10b05d1d2cc2b61.jpg" alt="Alopet">
+    </div>
+
+    <!-- CONTENT -->
+    <h2 class="footer-title">PetHome</h2>
+
+    <p class="footer-desc">
+      Dịch vụ spa, khách sạn, thú y và chăm sóc thú cưng chuyên nghiệp tại Hà Đông.
+    </p>
+
+    <p class="footer-hotline">
+      📞 Hotline / Zalo: <strong>0374626633</strong>
+    </p>
+
+    <div class="footer-address">
+      <p><strong>📍 Địa chỉ hệ thống:</strong></p>
+      <p>Cơ sở: Parkcity Hà Đông, Hà Nội</p>
+    </div>
+
+    <div class="footer-time">
+      <p><strong>⏰ Giờ làm việc:</strong></p>
+      <p>Từ Thứ 2 đến Chủ Nhật</p>
+      <p>Sáng: 8h30 – 12h | Chiều: 14h – 21h</p>
+    </div>
+
+  </div>
+</section>
+
+
+
+</body>
+</html>

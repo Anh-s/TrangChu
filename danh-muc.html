@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Danh mục– PetHome</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="">
+
+<link rel="icon" href="assets/images/favicon.png">
+<link rel="stylesheet" href="danh-muc.css">
+<link rel="stylesheet" href="danh-muc.css">
+</head>
+
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header">
+  <nav class="nav-bar">
+
+    <!-- MENU TRÁI -->
+    <ul class="menu left">
+      <li><a class="nav-item" href="index.html">🐾 Trang chủ</a></li>
+
+      <li class="dropdown">
+        <a class="nav-item " href="san-pham.html">🐾 Sản phẩm</a>
+        <ul class="submenu">
+          <li><a href="#">Phụ kiện cho chó</a></li>
+          <li><a href="#">Phụ kiện cho mèo</a></li>
+          <li><a href="#">Thức ăn cho chó</a></li>
+          <li><a href="#">Thức ăn cho mèo</a></li>
+          <li><a href="#">Thức ăn cho Hamster</a></li>
+        </ul>
+      </li>
+
+      <li><a class="nav-item " href="bang-gia.html">🐾 Bảng giá</a></li>
+    </ul>
+
+    <!-- LOGO GIỮA -->
+    <div class="logo">
+      <img src="https://sf-static.upanhlaylink.com/img/image_20260107fbb8f1a61b9bf169a10b05d1d2cc2b61.jpg" alt="PetHome">
+    </div>
+
+    <!-- MENU PHẢI -->
+    <ul class="menu right">
+            <li class="dropdown">
+        <a class="nav-item active" href="#">🐾 Danh mục</a>
+        <ul class="submenu">
+            <li><a href="javascript:void(0)" onclick="showDanhMuc('thu-y')">Dịch vụ thú y</a></li>
+            <li><a href="javascript:void(0)" onclick="showDanhMuc('chuyen-khoa')">Chuyên khoa tiêu biểu</a></li>
+            <li><a href="javascript:void(0)" onclick="showDanhMuc('thiet-bi')">Máy móc trang thiết bị</a></li>
+        </ul>
+        </li>
+
+      <li><a class="nav-item" href="tin-tuc.html">🐾 Tin tức mới</a></li>
+
+      <li class="dropdown small">
+        <a class="nav-item" href="danh-muc.html">🐾 Liên hệ</a>
+        <ul class="submenu">
+          <li><a href="#">📅 Đặt lịch</a></li>
+        </ul>
+      </li>
+    </ul>
+
+  </nav>
+
+  <!-- ICON GÓC PHẢI -->
+  <div class="nav-icons">
+    <a href="#" class="nav-icon">🔍</a>
+
+    <a href="javascript:void(0)" class="nav-icon" onclick="openAuth()">👤</a>
+<!-- GIỎ HÀNG DROPDOWN -->
+<div class="cart-wrapper">
+  <div class="nav-icon cart" onclick="toggleCart()">
+    🛒 <span class="cart-count">0</span>
+  </div>
+
+  <div class="cart-dropdown" id="cartDropdown">
+    <h4>Giỏ hàng</h4>
+    <div id="cartItems"></div>
+    <p class="empty-cart">Chưa có sản phẩm</p>
+
+    <div class="cart-footer">
+      <p>Tổng: <span id="cartTotal">0₫</span></p>
+      <button id="checkoutBtn" onclick="checkout()">Thanh toán</button>
+    </div>
+  </div>
+</div>
+
+</header>
+
+
+<!-- ===== DANH MỤC CONTENT ===== -->
+
+<section id="thu-y" class="dm-section active">
+  <div class="container">
+     <h1 class="ck-title">DỊCH VỤ THÚ Y</h1>
+    <p class="ck-subtitle">
+      PetHome cam kết mang đến dịch vụ thú y chất lượng cao, toàn diện từ chẩn đoán
+      đến điều trị – chăm sóc từ sức khỏe đến tinh thần cho thú cưng của bạn.
+
+      Với đội ngũ bác sĩ giàu kinh nghiệm, trang thiết bị hiện đại và tình yêu vô
+      điều kiện dành cho động vật, chúng tôi luôn tận tâm đồng hành cùng thú cưng
+      trong mọi giai đoạn phát triển.
+    </p>
+
+
+     <!-- ===== DỊCH VỤ 1 ===== -->
+    <div class="dm-item" service active id="dv1">
+      
+      <div class="dm-text">
+        <h2>1. Khám chữa bệnh – Tận tâm chăm sóc</h2>
+        <img src="anh3.png" alt="Khám chữa bệnh thú y">
+        <ul>
+          <li>🧑‍⚕️ Khám và điều trị chuyên sâu</li>
+          <p>Dịch vụ thú y chuyên nghiệp với đội ngũ bác sĩ nhiều năm kinh nghiệm, trang thiết bị hiện đại, chẩn đoán chính xác, điều trị hiệu quả.</p>
+          <li>💉 Tiêm phòng – tẩy giun – xét nghiệm – phẫu thuật</li>
+          <p>Đảm bảo quy trình an toàn, vô trùng tuyệt đối, theo dõi sức khỏe định kỳ, bảo vệ thú cưng toàn diện.</p>
+          <li>📋 Theo dõi & tư vấn sức khỏe trọn đời</li>
+          <p>Ghi nhận hồ sơ chi tiết – nhắc lịch tái khám – tư vấn dinh dưỡng và phát triển thể chất phù hợp từng giống loài.</p>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ===== DỊCH VỤ 2 ===== -->
+    <div class="dm-item">
+      <div class="dm-text">
+        <h2>2. Spa – Hotel & Food</h2>
+        <img src="anh2.png" alt="Spa & khách sạn thú cưng">
+        <ul>
+          <li>🧼 Spa thú cưng – tắm gội, cắt tỉa</li>
+            <p>Tắm gội bằng sản phẩm chuyên dụng</p>
+            <p>Cắt tỉa tạo kiểu chuyên nghiệp</p>
+            <p>Vệ sinh tai – mắt – móng đúng kỹ thuật</p>
+            <p>Giúp thú cưng sạch sẽ, thư giãn và đáng yêu hơn mỗi ngày!</p>
+          <li>🏨 Khách sạn thú cưng – giám sát 24/7</li>
+            <p>Phòng riêng sạch sẽ, thoáng mát, có điều hòa</p>
+            <p>Giám sát chăm sóc 24/7 bởi nhân viên yêu thú cưng</p>
+            <p>An toàn, tiện nghi như ở nhà – bạn yên tâm đi xa!</p>
+          <li>🍖 Thức ăn – dinh dưỡng theo giống loài</li>
+            <p>Đa dạng thương hiệu cao cấp: Royal Canin, SmartHeart, ANF…</p>
+            <p>Đáp ứng mọi nhu cầu từ cún con, mèo già đến thú cưng dị ứng</p>
+            <p>Tư vấn khẩu phần ăn và chế độ dinh dưỡng tối ưu bởi chuyên gia</p>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ===== DỊCH VỤ 3 ===== -->
+    <div class="dm-item">
+      
+      <div class="dm-text">
+        <h2>3. Dịch vụ hỏa táng thú cưng</h2>
+        <img src="anh1.png" alt="Hỏa táng thú cưng">
+        <ul>
+          <li>🌈 Tiễn biệt nhẹ nhàng – tôn trọng & yêu thương</li>
+          <li>🕊 Chuyên nghiệp & an toàn</li>
+            <p>Quy trình hỏa táng rõ ràng, sạch sẽ – đảm bảo tính pháp lý và sự riêng tư tuyệt đối cho mỗi thú cưng.</p>
+          <li>❤️ Tận tâm trong từng khoảnh khắc</li>
+            <p>Chúng tôi hiểu rằng, mỗi bé là một thành viên trong gia đình. Dịch vụ được thực hiện bằng tình yêu và sự trân trọng.</p>
+          <li>⏰ Phục vụ 24/7 – Có mặt khi bạn cần</li>
+            <p>Luôn sẵn sàng tiếp nhận – hỗ trợ mọi khung giờ, kể cả ban đêm, ngày lễ.</p>
+          <li>🚗 Đưa đón tận nơi – Nhanh chóng, chu đáo</li>
+            <p>Luôn sẵn sàng tiếp nhận – hỗ trợ mọi khung giờ, kể cả ban đêm, ngày lễ.</p>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="chuyen-khoa" class="dm-section">
+  <div class="container">
+    <h1 class="ck-title">CHUYÊN KHOA TIÊU BIỂU</h1>
+    <p class="ck-subtitle">
+    Dịch vụ y tế chuyên sâu – đội ngũ bác sĩ giàu kinh nghiệm
+    </p>
+    <div class="ck-grid">
+      <div class="ck-item">
+        <img src="anh4.png" alt="">
+        <h3>Tai – Mũi – Họng</h3>
+      </div>
+
+      <div class="ck-item">
+        <img src="anh5.png" alt="">
+        <h3>Răng – Hàm – Mặt</h3>
+        </div>
+
+      <div class="ck-item">
+        <img src="anh6.png" alt="">
+        <h3>Xét nghiệm thú y</h3>
+      </div>
+
+      <div class="ck-item">
+        <img src="anh7.png" alt="">
+        <h3>Sản khoa – Hỗ trợ sinh sản</h3>
+      </div>
+
+      <div class="ck-item">
+        <img src="anh8.png" alt="">
+        <h3>Nội khoa tổng quát</h3>
+      </div>
+
+      <div class="ck-item">
+        <img src="anh9.png" alt="">
+        <h3>Tiêm phòng – Phòng bệnh</h3>
+      </div>
+
+      <div class="ck-item">
+        <img src="anh10.png" alt="">
+        <h3>Chẩn đoán hình ảnh</h3>
+      </div>
+
+      <div class="ck-item">
+        <img src="anh11.png" alt="">
+        <h3>Bệnh truyền nhiễm</h3>
+      </div>
+
+    </div>
+
+    <h1 class="ck-title">🐾 CÁC CHUYÊN KHOA THÚ Y TẠI PETHOME</h1>
+
+    <p class="ck-intro">
+      Tại <strong>Alo Pet</strong>, chúng tôi cung cấp đầy đủ các chuyên khoa thú y hiện đại,
+      đảm bảo chăm sóc toàn diện cho thú cưng từ đầu đến chân.
+      Với đội ngũ bác sĩ giàu kinh nghiệm cùng trang thiết bị tiên tiến,
+      mỗi dịch vụ đều được thực hiện chuyên sâu, tận tâm và an toàn tuyệt đối.
+    </p>
+
+    <div class="ck-list">
+
+      <div class="ck-box">
+        <h3>🦷 Răng – Hàm – Mặt</h3>
+        <p>
+          Khám và điều trị các vấn đề về răng miệng như viêm nướu, viêm nha chu,
+          gãy răng, áp xe răng, lệch hàm.
+        </p>
+        <p class="ck-service">
+          👉 Dịch vụ: Cạo vôi răng, nhổ răng, chỉnh khớp cắn, vệ sinh răng định kỳ.
+        </p>
+      </div>
+
+      <div class="ck-box">
+        <h3>👂 Tai – Mũi – Họng</h3>
+        <p>
+          Chẩn đoán và điều trị viêm tai giữa, viêm tai ngoài,
+          dị vật tai – mũi – họng, viêm họng mãn tính, nghẹt mũi.
+        </p>
+        <p class="ck-service">
+          👉 Điều trị bằng thuốc, làm sạch chuyên sâu, theo dõi định kỳ.
+        </p>
+      </div>
+
+      <div class="ck-box">
+        <h3>🐣 Sản khoa – Hỗ trợ sinh sản</h3>
+        <p>
+          Theo dõi thai kỳ, đỡ đẻ, mổ đẻ, xử lý khó sinh,
+          kiểm tra và điều trị viêm tử cung, chăm sóc sau sinh.
+        </p>
+        <p class="ck-service">
+          👉 Dịch vụ: Siêu âm thai, tiêm dưỡng thai, can thiệp sinh sản an toàn.
+        </p>
+      </div>
+
+      <div class="ck-box">
+        <h3>🖥 Chẩn đoán hình ảnh</h3>
+        <p>
+          Ứng dụng công nghệ hiện đại: siêu âm, X-quang kỹ thuật số,
+          giúp phát hiện sớm bệnh lý xương khớp, tim, phổi, ổ bụng.
+        </p>
+        <p class="ck-service">
+          👉 Kết quả nhanh – hình ảnh rõ nét – hỗ trợ chẩn đoán chính xác.
+        </p>
+      </div>
+
+      <div class="ck-box">
+        <h3>🧪 Xét nghiệm thú y</h3>
+        <p>
+          Xét nghiệm máu, nước tiểu, phân, test nhanh Care, Parvo, FPV,
+          sinh hóa – huyết học giúp phát hiện bệnh sớm.
+        </p>
+        <p class="ck-service">
+          👉 Phòng lab riêng biệt – vô trùng tuyệt đối – kết quả nhanh chóng.
+        </p>
+      </div>
+
+      <div class="ck-box">
+        <h3>💊 Nội khoa tổng quát</h3>
+        <p>
+          Điều trị các bệnh tiêu hóa, gan, thận, hô hấp,
+          tim mạch, nội tiết, dị ứng bằng phác đồ phù hợp từng thể trạng.
+        </p>
+        <p class="ck-service">
+          👉 Theo dõi sát sao – điều trị hiệu quả – hạn chế tái phát.
+        </p>
+      </div>
+
+      <div class="ck-box">
+        <h3>🦠 Bệnh truyền nhiễm</h3>
+        <p>
+          Tầm soát và điều trị các bệnh nguy hiểm như Care, Parvo, FPV,
+          giảm bạch cầu, nấm da, viêm phúc mạc.
+        </p>
+        <p class="ck-service">
+          👉 Cách ly và điều trị theo quy chuẩn nghiêm ngặt.
+        </p>
+      </div>
+
+      <div class="ck-box">
+        <h3>🥩 Dinh dưỡng – Tư vấn thể trạng</h3>
+        <p>
+          Tư vấn chế độ ăn phù hợp theo giống loài, độ tuổi,
+          bệnh lý hoặc tình trạng thừa – còi cân.
+        </p>
+        <p class="ck-service">
+          👉 Lập khẩu phần dinh dưỡng riêng cho từng thú cưng.
+        </p>
+      </div>
+
+      <div class="ck-box">
+        <h3>💉 Tiêm phòng – Phòng bệnh</h3>
+        <p>
+          Tiêm vaccine phòng các bệnh nguy hiểm:
+          Care, Parvo, dại, viêm gan, cúm mèo.
+        </p>
+        <p class="ck-service">
+          👉 Lưu hồ sơ sức khỏe – nhắc lịch tiêm tự động – an toàn đầy đủ.
+        </p>
+      </div>
+  </div>
+</section>
+
+
+
+<section id="thiet-bi" class="dm-section">
+  <div class="container">
+
+    <h1 class="ck-title">MÁY MÓC & TRANG THIẾT BỊ HIỆN ĐẠI</h1>
+    <p class="ck-subtitle">
+      Hệ thống trang thiết bị thú y tiên tiến – hỗ trợ chẩn đoán chính xác,
+      điều trị an toàn và hiệu quả cho thú cưng
+    </p>
+
+    <div class="tb-grid">
+
+      <div class="tb-item">
+        <img src="anh14.png" alt="Máy xét nghiệm máu">
+        <h3>🔬 Máy xét nghiệm máu tự động</h3>
+        <p>
+          Phân tích nhanh các chỉ số sinh hóa – huyết học,
+          hỗ trợ phát hiện sớm bệnh lý nội khoa.
+        </p>
+      </div>
+
+      <div class="tb-item">
+        <img src="anh15.png" alt="Máy X-Quang">
+        <h3>📸 Máy X-Quang kỹ thuật số</h3>
+        <p>
+          Hình ảnh rõ nét, liều tia thấp,
+          chẩn đoán chính xác các bệnh xương khớp, phổi, ổ bụng.
+        </p>
+      </div>
+
+      <div class="tb-item">
+        <img src="anh16.png" alt="Máy siêu âm thú y">
+        <h3>🧪 Máy siêu âm thú y</h3>
+        <p>
+          Theo dõi thai kỳ, phát hiện khối u,
+          bệnh lý gan – thận – tim mạch.
+        </p>
+      </div>
+
+      <div class="tb-item">
+        <img src="anh18.png" alt="Kính hiển vi">
+        <h3>🛏 Kính hiển vi</h3>
+        <p>
+         Hỗ trợ việc quan sát mẫu bệnh học và chuẩn đoán bệnh
+         do ký sinh trùng hoặc vi khuẩn gây ra.
+        </p>
+      </div>
+
+      <div class="tb-item">
+        <img src="anh17.jpg" alt="Máy gây mê">
+        <h3>❄️ Máy gây mê – hồi sức</h3>
+        <p>
+          Kiểm soát hô hấp – nhịp tim,
+          đảm bảo thú cưng an toàn trong suốt quá trình phẫu thuật.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<script>
+function showDanhMuc(id) {
+  document.querySelectorAll('.dm-section').forEach(section => {
+    section.classList.remove('active');
+  });
+
+  const target = document.getElementById(id);
+  if (target) {
+    target.classList.add('active');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+}
+</script>
+
+
+
+
+
+
+
+<!-- ================= FOOTER BANNER CAM ================= -->
+<section class="footer-orange">
+  <div class="footer-inner">
+
+    <!-- ICON -->
+    <div class="footer-logo">
+      <img src="https://sf-static.upanhlaylink.com/img/image_20260107fbb8f1a61b9bf169a10b05d1d2cc2b61.jpg" alt="Alopet">
+    </div>
+
+    <!-- CONTENT -->
+    <h2 class="footer-title">PetHome</h2>
+
+    <p class="footer-desc">
+      Dịch vụ spa, khách sạn, thú y và chăm sóc thú cưng chuyên nghiệp tại Hà Đông.
+    </p>
+
+    <p class="footer-hotline">
+      📞 Hotline / Zalo: <strong>0374626633</strong>
+    </p>
+
+    <div class="footer-address">
+      <p><strong>📍 Địa chỉ hệ thống:</strong></p>
+      <p>Cơ sở: Parkcity Hà Đông, Hà Nội</p>
+    </div>
+
+    <div class="footer-time">
+      <p><strong>⏰ Giờ làm việc:</strong></p>
+      <p>Từ Thứ 2 đến Chủ Nhật</p>
+      <p>Sáng: 8h30 – 12h | Chiều: 14h – 21h</p>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Bảng giá dịch vụ – PetHome</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Bảng giá dịch vụ chăm sóc thú cưng tại PetHome: grooming, tắm rửa, cắt tỉa, khách sạn thú cưng.">
+
+<link rel="icon" href="assets/images/favicon.png">
+<link rel="stylesheet" href="bang-gia.css">
+<link rel="stylesheet" href="bang-gia.css">
+</head>
+
+<body>
+
+<!-- ===== HEADER / MENU (GIỐNG INDEX) ===== -->
+<header class="header">
+  <nav class="nav-bar">
+
+    <!-- MENU TRÁI -->
+    <ul class="menu left">
+      <li><a class="nav-item" href="index.html">🐾 Trang chủ</a></li>
+
+      <li class="dropdown">
+        <a class="nav-item " href="san-pham.html">🐾 Sản phẩm</a>
+        <ul class="submenu">
+          <li><a href="#">Phụ kiện cho chó</a></li>
+          <li><a href="#">Phụ kiện cho mèo</a></li>
+          <li><a href="#">Thức ăn cho chó</a></li>
+          <li><a href="#">Thức ăn cho mèo</a></li>
+          <li><a href="#">Thức ăn cho Hamster</a></li>
+        </ul>
+      </li>
+
+      <li><a class="nav-item active" href="bang-gia.html">🐾 Bảng giá</a></li>
+    </ul>
+
+    <!-- LOGO GIỮA -->
+    <div class="logo">
+      <img src="https://sf-static.upanhlaylink.com/img/image_20260107fbb8f1a61b9bf169a10b05d1d2cc2b61.jpg" alt="PetHome">
+    </div>
+
+    <!-- MENU PHẢI -->
+    <ul class="menu right">
+      <li class="dropdown">
+        <a class="nav-item" href="danh-muc.html">🐾 Danh mục</a>
+        <ul class="submenu">
+          <li><a href="#">Dịch vụ thú y</a></li>
+          <li><a href="#">Chuyên khoa tiêu biểu</a></li>
+          <li><a href="#">Máy móc trang thiết bị</a></li>
+        </ul>
+      </li>
+
+      <li><a class="nav-item" href="tin-tuc.html">🐾 Tin tức mới</a></li>
+
+      <li class="dropdown small">
+        <a class="nav-item" href="lien-he.html">🐾 Liên hệ</a>
+        <ul class="submenu">
+          <li><a href="#">📅 Đặt lịch</a></li>
+        </ul>
+      </li>
+    </ul>
+
+  </nav>
+
+  <!-- ICON GÓC PHẢI -->
+  <div class="nav-icons">
+    <a href="#" class="nav-icon">🔍</a>
+
+    <a href="javascript:void(0)" class="nav-icon" onclick="openAuth()">👤</a>
+<!-- GIỎ HÀNG DROPDOWN -->
+<div class="cart-wrapper">
+  <div class="nav-icon cart" onclick="toggleCart()">
+    🛒 <span class="cart-count">0</span>
+  </div>
+
+  <div class="cart-dropdown" id="cartDropdown">
+    <h4>Giỏ hàng</h4>
+    <div id="cartItems"></div>
+    <p class="empty-cart">Chưa có sản phẩm</p>
+
+    <div class="cart-footer">
+      <p>Tổng: <span id="cartTotal">0₫</span></p>
+      <button id="checkoutBtn" onclick="checkout()">Thanh toán</button>
+    </div>
+  </div>
+</div>
+
+</header>
+
+<!-- ===== MAIN ===== -->
+<main id="main">
+
+<!-- ===== PAGE TITLE ===== -->
+<section class="page-title">
+  <div class="container">
+    <h1>Bảng giá dịch vụ tại PetHome</h1>
+    <p>Minh bạch – Hợp lý – Chất lượng đảm bảo</p>
+  </div>
+</section>
+
+<!-- ===== GROOMING ===== -->
+<section class="price-section">
+  <div class="container">
+    <h2>Dịch vụ Grooming thú cưng</h2>
+    <table class="price-table" border="1" cellspacing="0" cellpadding="8">
+      <thead>
+        <tr>
+          <th>Dịch vụ</th>
+          <th>Loại thú cưng</th>
+          <th>Giá (VNĐ)</th>
+          <th>Ghi chú</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td rowspan="4">Tắm và chải lông</td>
+          <td>Chó nhỏ (dưới 5kg)</td>
+          <td>100.000 – 200.000</td>
+          <td>Tùy độ dài lông và tình trạng lông</td>
+        </tr>
+        <tr>
+          <td>Chó vừa (5-15kg)</td>
+          <td>200.000 – 350.000</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Chó lớn (trên 15kg)</td>
+          <td>350.000 – 500.000</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Mèo</td>
+          <td>150.000 – 300.000</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Thú cưng nhỏ (thỏ, chuột lang…)</td>
+          <td colspan="2">50.000 – 150.000</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Cắt tỉa lông</td>
+          <td>Chó / Mèo</td>
+          <td colspan="2">Theo giống loài và kiểu cắt</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ===== TRÔNG GIỮ THÚ CƯNG ===== -->
+<section class="price-section">
+  <div class="container">
+    <h2>Dịch vụ Trông giữ thú cưng</h2>
+    <table class="price-table" border="1" cellspacing="0" cellpadding="8">
+      <thead>
+        <tr>
+          <th>Dịch vụ</th>
+          <th>Loại thú cưng</th>
+          <th>Giá (VNĐ/ngày)</th>
+          <th>Ghi chú</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Trông giữ thú cưng</td>
+          <td>Chó / Mèo</td>
+          <td>100.000 – 500.000</td>
+          <td>Tùy kích thước và thời gian</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ===== DỊCH VỤ Y TẾ ===== -->
+<section class="price-section">
+  <div class="container">
+    <h2>Dịch vụ Y tế thú cưng</h2>
+    <table class="price-table" border="1" cellspacing="0" cellpadding="8">
+      <thead>
+        <tr>
+          <th>Dịch vụ</th>
+          <th>Chi tiết</th>
+          <th>Giá (VNĐ)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Tiêm phòng</td>
+          <td>Mũi tiêm</td>
+          <td>100.000 – 300.000</td>
+        </tr>
+        <tr>
+          <td>Khám bệnh</td>
+          <td>Lần khám</td>
+          <td>100.000 – 500.000</td>
+        </tr>
+        <tr>
+          <td>Điều trị bệnh</td>
+          <td>Theo loại bệnh và phương pháp</td>
+          <td>Theo phương án</td>
+        </tr>
+        <tr>
+          <td>Phẫu thuật</td>
+          <td>Theo loại phẫu thuật</td>
+          <td>Theo phương án</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ===== DỊCH VỤ SPA ===== -->
+<section class="price-section">
+  <div class="container">
+    <h2>Dịch vụ Spa thú cưng</h2>
+    <table class="price-table" border="1" cellspacing="0" cellpadding="8">
+      <thead>
+        <tr>
+          <th>Dịch vụ</th>
+          <th>Giá (VNĐ)</th>
+          <th>Ghi chú</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Tắm spa</td>
+          <td>200.000 – 700.000</td>
+          <td>Tùy cân nặng và dịch vụ đi kèm</td>
+        </tr>
+        <tr>
+          <td>Cắt móng</td>
+          <td>50.000</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Vệ sinh tai</td>
+          <td>50.000</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Chải lông gỡ rối</td>
+          <td>50.000 – 200.000</td>
+          <td>Tùy độ rối của lông</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ===== DỊCH VỤ KHÁC ===== -->
+<section class="price-section">
+  <div class="container">
+    <h2>Dịch vụ khác</h2>
+    <table class="price-table" border="1" cellspacing="0" cellpadding="8">
+      <thead>
+        <tr>
+          <th>Dịch vụ</th>
+          <th>Chi tiết</th>
+          <th>Giá (VNĐ)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Dắt thú cưng đi dạo</td>
+          <td>Giờ</td>
+          <td>50.000</td>
+        </tr>
+        <tr>
+          <td>Huấn luyện thú cưng</td>
+          <td>Theo khóa học</td>
+          <td>Theo khóa học</td>
+        </tr>
+        <tr>
+          <td>Vận chuyển thú cưng</td>
+          <td>Theo quãng đường</td>
+          <td>Theo quãng đường</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+
+<!-- ===== NOTE ===== -->
+<section class="price-note">
+  <div class="container">
+    <p>
+      🔔 <b>Lưu ý:</b> Giá dịch vụ có thể thay đổi tùy theo kích thước, giống loài và tình trạng sức khỏe của thú cưng. 
+      Vui lòng liên hệ PetHome để được tư vấn chi tiết.
+    </p>
+  </div>
+</section>
+
+</main>
+
+
+
+<!-- ================= FOOTER BANNER CAM ================= -->
+<section class="footer-orange">
+  <div class="footer-inner">
+
+    <!-- ICON -->
+    <div class="footer-logo">
+      <img src="https://sf-static.upanhlaylink.com/img/image_20260107fbb8f1a61b9bf169a10b05d1d2cc2b61.jpg" alt="Alopet">
+    </div>
+
+    <!-- CONTENT -->
+    <h2 class="footer-title">PetHome</h2>
+
+    <p class="footer-desc">
+      Dịch vụ spa, khách sạn, thú y và chăm sóc thú cưng chuyên nghiệp tại Hà Đông.
+    </p>
+
+    <p class="footer-hotline">
+      📞 Hotline / Zalo: <strong>0374626633</strong>
+    </p>
+
+    <div class="footer-address">
+      <p><strong>📍 Địa chỉ hệ thống:</strong></p>
+      <p>Cơ sở: Parkcity Hà Đông, Hà Nội</p>
+    </div>
+
+    <div class="footer-time">
+      <p><strong>⏰ Giờ làm việc:</strong></p>
+      <p>Từ Thứ 2 đến Chủ Nhật</p>
+      <p>Sáng: 8h30 – 12h | Chiều: 14h – 21h</p>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>

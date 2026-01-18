@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Liên hệ & Đặt lịch – PetHome</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Liên hệ PetHome để đặt lịch chăm sóc thú cưng, grooming, khách sạn thú cưng và tư vấn sản phẩm.">
+
+<link rel="icon" href="assets/images/favicon.png">
+<link rel="stylesheet" href="lien-he.css">
+<link rel="stylesheet" href="lien-he.css">
+</head>
+
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header">
+  <nav class="nav-bar">
+
+    <!-- MENU TRÁI -->
+    <ul class="menu left">
+      <li><a class="nav-item" href="index.html">🐾 Trang chủ</a></li>
+
+      <li class="dropdown">
+        <a class="nav-item " href="san-pham.html">🐾 Sản phẩm</a>
+        <ul class="submenu">
+          <li><a href="#">Phụ kiện cho chó</a></li>
+          <li><a href="#">Phụ kiện cho mèo</a></li>
+          <li><a href="#">Thức ăn cho chó</a></li>
+          <li><a href="#">Thức ăn cho mèo</a></li>
+          <li><a href="#">Thức ăn cho Hamster</a></li>
+        </ul>
+      </li>
+
+      <li><a class="nav-item " href="bang-gia.html">🐾 Bảng giá</a></li>
+    </ul>
+
+    <!-- LOGO GIỮA -->
+    <div class="logo">
+      <img src="https://sf-static.upanhlaylink.com/img/image_20260107fbb8f1a61b9bf169a10b05d1d2cc2b61.jpg" alt="PetHome">
+    </div>
+
+    <!-- MENU PHẢI -->
+    <ul class="menu right">
+      <li class="dropdown">
+        <a class="nav-item" href="danh-muc.html">🐾 Danh mục</a>
+        <ul class="submenu">
+          <li><a href="#">Dịch vụ thú y</a></li>
+          <li><a href="#">Chuyên khoa tiêu biểu</a></li>
+          <li><a href="#">Máy móc trang thiết bị</a></li>
+        </ul>
+      </li>
+
+      <li><a class="nav-item" href="tin-tuc.html">🐾 Tin tức mới</a></li>
+
+      <li class="dropdown small">
+        <a class="nav-item active" href="lien-he.html">🐾 Liên hệ</a>
+        <ul class="submenu">
+          <li><a href="#">📅 Đặt lịch</a></li>
+        </ul>
+      </li>
+    </ul>
+
+  </nav>
+
+  <!-- ICON GÓC PHẢI -->
+  <div class="nav-icons">
+    <a href="#" class="nav-icon">🔍</a>
+
+     <div class="user-wrapper">
+  <div class="user-icon" onclick="toggleUserMenu()">
+    <img src="https://demoda.vn/wp-content/uploads/2022/01/tai-anh-dong-de-thuong-1.gif" />
+  </div>
+
+  <div id="userMenu" class="user-menu">
+    <!-- JS render -->
+  </div>
+</div><!-- GIỎ HÀNG DROPDOWN -->
+<div class="cart-wrapper">
+  <div class="nav-icon cart" onclick="toggleCart()">
+    🛒 <span class="cart-count">0</span>
+  </div>
+
+  <div class="cart-dropdown" id="cartDropdown">
+    <h4>Giỏ hàng</h4>
+    <div id="cartItems"></div>
+    <p class="empty-cart">Chưa có sản phẩm</p>
+
+    <div class="cart-footer">
+      <p>Tổng: <span id="cartTotal">0₫</span></p>
+      <button id="checkoutBtn" onclick="checkout()">Thanh toán</button>
+    </div>
+  </div>
+</div>
+
+</header>
+
+<!-- ===== MAIN ===== -->
+<main id="main">
+
+<!-- ===== CONTACT SECTION ===== -->
+<section class="contact-section">
+  <div class="container contact-container">
+    <h2 class="section-title">Liên hệ & Đặt lịch</h2>
+    <p class="section-desc">Chúng tôi luôn sẵn sàng hỗ trợ bạn và thú cưng của bạn</p>
+
+    <div class="contact-grid">
+      
+      <!-- CONTACT INFO -->
+      <div class="contact-info-box">
+        <h3>Thông tin liên hệ</h3>
+        <ul class="contact-list">
+          <li>📍 <b>Địa chỉ:</b>Parkcity Hà Đông, Hà Nội</li>
+          <li>📞 <b>Hotline:</b> 0374626633</li>
+          <li>📧 <b>Email:</b> thucunghadong@gmail.com</li>
+          <li>⏰ <b>Giờ mở cửa:</b> 08:00 – 20:00 (Thứ 2 – Chủ nhật)</li>
+        </ul>
+
+        <h3>Mạng xã hội</h3>
+        <div class="contact-socials">
+          <a href="#" class="social-icon">🐶</a>
+          <a href="#" class="social-icon">📘</a>
+          <a href="#" class="social-icon">📸</a>
+          <a href="#" class="social-icon">🐦</a>
+        </div>
+      </div>
+
+      <!-- BOOKING FORM -->
+      <div class="contact-form-box">
+        <h3>Đặt lịch chăm sóc thú cưng</h3>
+        <form action="#" method="post" class="contact-form">
+          <div class="form-group">
+            <label for="name">Họ và tên</label>
+            <input type="text" id="name" name="name" placeholder="Nhập họ tên" required>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Số điện thoại</label>
+            <input type="tel" id="phone" name="phone" placeholder="Nhập số điện thoại" required>
+          </div>
+
+          <div class="form-group">
+            <label for="pet">Loại thú cưng</label>
+            <select id="pet" name="pet">
+              <option>Chó</option>
+              <option>Mèo</option>
+              <option>Hamster</option>
+              <option>Chim</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="service">Dịch vụ</label>
+            <select id="service" name="service">
+              <option>Grooming</option>
+              <option>Khách sạn thú cưng</option>
+              <option>Mua sản phẩm</option>
+              <option>Tư vấn</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="date">Ngày đặt lịch</label>
+            <input type="date" id="date" name="date">
+          </div>
+
+          <div class="form-group">
+            <label for="note">Ghi chú</label>
+            <textarea id="note" name="note" placeholder="Ghi chú thêm..."></textarea>
+          </div>
+
+          <button type="button" class="btn-submit" onclick="submitBooking()">Gửi yêu cầu</button>
+        </form>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+</main>
+<script>
+function submitBooking() {
+  const name = document.getElementById("name").value;
+  const phone = document.getElementById("phone").value;
+  const date = document.getElementById("date").value;
+
+  if (!name || !phone || !date) {
+    alert("⚠️ Vui lòng nhập đầy đủ Họ tên, SĐT và Ngày đặt lịch");
+    return;
+  }
+
+  alert("✅ Đặt lịch thành công!\nPetHome sẽ liên hệ với bạn sớm nhất 🐾");
+
+  // reset form sau khi đặt lịch
+  document.querySelector(".contact-form").reset();
+}
+</script>
+
+
+<!-- ================= FOOTER BANNER CAM ================= -->
+<section class="footer-orange">
+  <div class="footer-inner">
+
+    <!-- ICON -->
+    <div class="footer-logo">
+      <img src="https://sf-static.upanhlaylink.com/img/image_20260107fbb8f1a61b9bf169a10b05d1d2cc2b61.jpg" alt="Alopet">
+    </div>
+
+    <!-- CONTENT -->
+    <h2 class="footer-title">PetHome</h2>
+
+    <p class="footer-desc">
+      Dịch vụ spa, khách sạn, thú y và chăm sóc thú cưng chuyên nghiệp tại Hà Đông.
+    </p>
+
+    <p class="footer-hotline">
+      📞 Hotline / Zalo: <strong>0374626633</strong>
+    </p>
+
+    <div class="footer-address">
+      <p><strong>📍 Địa chỉ hệ thống:</strong></p>
+      <p>Cơ sở: Parkcity Hà Đông, Hà Nội</p>
+    </div>
+
+    <div class="footer-time">
+      <p><strong>⏰ Giờ làm việc:</strong></p>
+      <p>Từ Thứ 2 đến Chủ Nhật</p>
+      <p>Sáng: 8h30 – 12h | Chiều: 14h – 21h</p>
+    </div>
+
+  </div>
+</section>
+
+<script>
+function toggleUserMenu() {
+  const menu = document.getElementById("userMenu");
+  const currentUser = JSON.parse(localStorage.getItem("currentUser"));
+
+  // ❌ Chưa đăng nhập
+  if (!currentUser) {
+    window.location.href = "login.html";
+    return;
+  }
+
+  // ✅ Đã đăng nhập → render thông tin
+  menu.innerHTML = `
+    <div class="user-info">
+      <img src="https://cdn-icons-png.flaticon.com/512/616/616408.png">
+      <div>
+        <h4>${currentUser.name}</h4>
+        <p>${currentUser.email}</p>
+      </div>
+    </div>
+
+    <div class="user-role">
+      🐾 Khách hàng PetHome
+    </div>
+
+    <button onclick="logout()">Đăng xuất</button>
+  `;
+
+  menu.style.display =
+    menu.style.display === "block" ? "none" : "block";
+}
+
+function logout() {
+  localStorage.removeItem("currentUser");
+  alert("👋 Đã đăng xuất");
+  location.reload();
+}
+
+// Ẩn menu khi click ra ngoài
+document.addEventListener("click", function (e) {
+  const menu = document.getElementById("userMenu");
+  const icon = document.querySelector(".user-icon");
+
+  if (!menu.contains(e.target) && !icon.contains(e.target)) {
+    menu.style.display = "none";
+  }
+});
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Chăm Sóc Thú Cưng PetHome - Chuyên Nghiệp, Tận Tâm</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="PetHome  cung cấp dịch vụ chăm sóc thú cưng, grooming, khách sạn thú cưng, phụ kiện và thức ăn chất lượng cao.">
+<meta name="keywords" content="PetHome, chăm sóc thú cưng, spa thú cưng">
+
+<meta property="og:title" content="PetHome - Chăm Sóc Thú Cưng">
+<meta property="og:description" content="PetHome – Nâng tầm cuộc sống thú cưng của bạn">
+<meta property="og:type" content="website">
+
+<link rel="icon" href="assets/images/favicon.png">
+<link rel="stylesheet" href="assets.css">
+</head>
+<script>
+  window.addEventListener("scroll", function () {
+    const header = document.querySelector(".header");
+    if (window.scrollY > 100) {
+      header.classList.add("shrink");
+    } else {
+      header.classList.remove("shrink");
+    }
+  });
+</script>
+
+
+<body>
+
+
+<!-- ===== HEADER / MENU ===== -->
+<header class="header">
+  <nav class="nav-bar">
+
+    <ul class="menu left">
+      <li><a class="nav-item active" href="index.html">🐾 Trang chủ</a></li>
+      <li class="dropdown">
+        <a class="nav-item" href="san-pham.html">🐾 Sản phẩm</a>
+        <ul class="submenu">
+          <li><a href="#">Phụ kiện cho chó</a></li>
+          <li><a href="#">Phụ kiện cho mèo</a></li>
+          <li><a href="#">Thức ăn cho chó</a></li>
+          <li><a href="#">Thức ăn cho mèo</a></li>
+          <li><a href="#">Thức ăn cho Hamster</a></li>
+        </ul>
+      </li>
+      <li><a class="nav-item" href="bang-gia.html">🐾 Bảng giá</a></li>
+    </ul>
+
+    <!-- LOGO -->
+    <div class="logo">
+      <img src="https://sf-static.upanhlaylink.com/img/image_20260107fbb8f1a61b9bf169a10b05d1d2cc2b61.jpg" alt="PetHome">
+    </div>
+
+    <ul class="menu right">
+      <li class="dropdown">
+        <a class="nav-item" href="danh-muc.html">🐾 Danh mục</a>
+        <ul class="submenu">
+          <li><a href="#">Dịch vụ thú y</a></li>
+          <li><a href="#">Chuyên khoa tiêu biểu</a></li>
+          <li><a href="#">Máy móc trang thiết bị</a></li>
+        </ul>
+      </li>
+
+      <li><a class="nav-item" href="tin-tuc.html">🐾 Tin tức mới</a></li>
+
+      <li class="dropdown small">
+        <a class="nav-item" href="#">🐾 Liên hệ</a>
+        <ul class="submenu">
+          <li><a href="#">📅 Đặt lịch</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+    <div class="nav-icons">
+    <a href="#" class="nav-icon">🔍</a>
+ <div class="user-wrapper">
+  <div class="user-icon" onclick="toggleUserMenu()">
+    <img src="https://demoda.vn/wp-content/uploads/2022/01/tai-anh-dong-de-thuong-1.gif" />
+  </div>
+
+  <div id="userMenu" class="user-menu">
+    <!-- JS render -->
+  </div>
+</div>
+
+
+   <div class="cart-wrapper">
+  <div class="nav-icon cart" onclick="toggleCart()">
+    🛒
+    <span class="cart-count">0</span>
+  </div>
+
+  <div class="cart-dropdown" id="cartDropdown">
+    <h4>Giỏ hàng</h4>
+    <div id="cartItems"></div>
+    <p class="empty-cart"></p>
+  </div>
+</div>
+
+  </div>
+</header>
+<!-- ===== BANNER ===== -->
+<section class="banner">
+  <div class="banner-content">
+    <h1>Grooming – Hotel & Hospital</h1>
+    <h2 class="brand">PETHOME</h2>
+
+    <ul>
+      <li>🐾 Tắm – cắt tỉa – spa</li>
+      <li>🐾 Khách sạn thú cưng</li>
+      <li>🐾 Khám, điều trị, phẫu thuật</li>
+    </ul>
+
+    <div class="hotline">0969.810.015</div>
+  </div>
+</section>
+<!-- ===== PET CATEGORY BANNER ===== -->
+<section class="pet-banner">
+  <div class="container">
+
+    <!-- TIÊU ĐỀ -->
+    <div class="pet-banner-title">
+      <h2>Chào mừng bạn đến với <span>PetHome</span></h2>
+      <div class="pet-banner-decor">🐾 🐾 🐾</div>
+    </div>
+
+    <!-- DANH MỤC CLICK -->
+    <div class="pet-banner-list">
+
+      <a href="cho.html" class="pet-banner-item">
+        <div class="pet-circle">
+          <img src="conCho.png" alt="Chó">
+        </div>
+        <h3>DÀNH CHO CHÓ</h3>
+        <p>Chó và các sản phẩm chuyên dành cho chó</p>
+      </a>
+
+      <a href="meo.html" class="pet-banner-item">
+        <div class="pet-circle">
+          <img src="ConMeo.png" alt="Mèo">
+        </div>
+        <h3>DÀNH CHO MÈO</h3>
+        <p>Mèo và các sản phẩm chuyên dành cho mèo</p>
+      </a>
+
+      <a href="hamster.html" class="pet-banner-item">
+        <div class="pet-circle">
+          <img src="Hamster.png" alt="Hamster">
+        </div>
+        <h3>DÀNH CHO HAMSTER</h3>
+        <p>Hamster và các sản phẩm chuyên dành cho Hamster</p>
+      </a>
+
+      <a href="chim.html" class="pet-banner-item">
+        <div class="pet-circle">
+          <img src="Vet.png" alt="Chim">
+        </div>
+        <h3>DÀNH CHO CHIM</h3>
+        <p>Chim và các sản phẩm chuyên dành cho chim</p>
+      </a>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== PEThome INTRO BANNER ===== -->
+<section class="pethome-banner">
+  <div class="container">
+
+    <h2 class="pethome-title">
+      PetHome – <span>Nâng tầm cuộc sống Thú Cưng của Bạn</span>
+    </h2>
+
+    <p class="pethome-greeting">
+      Chào bạn, người bạn của những người bạn bốn chân!
+    </p>
+
+    <div class="pethome-content">
+      <p>
+        Trong thế giới hiện đại, thú cưng không chỉ là vật nuôi mà còn là một thành viên thân thiết trong gia đình.
+        Chúng mang đến niềm vui, sự đồng hành và những khoảnh khắc ấm áp vô giá.
+      </p>
+
+      <p>
+        Hiểu được điều đó, <b>PetHome</b> ra đời với sứ mệnh trở thành người bạn đồng hành tin cậy,
+        giúp bạn chăm sóc thú cưng một cách toàn diện và chu đáo nhất.
+      </p>
+
+      <p>
+        PetHome không chỉ là một dịch vụ, mà là một cộng đồng dành cho những người yêu thú cưng.
+        Chúng tôi mang đến hệ sinh thái chăm sóc đa dạng từ grooming, khách sạn thú cưng
+        đến các gói chăm sóc chuyên sâu.
+      </p>
+
+      <h3 class="pethome-subtitle">Các dịch vụ nổi bật tại PetHome</h3>
+
+      <ul class="pethome-services">
+        <li><b>Grooming chuyên nghiệp:</b> Tắm – sấy – cắt tỉa – chăm sóc tai, móng, tuyến hôi.</li>
+        <li><b>Khách sạn thú cưng:</b> Không gian sạch sẽ, giám sát 24/7, dinh dưỡng phù hợp.</li>
+        <li><b>Dịch vụ đưa đón:</b> Xe chuyên dụng – tài xế giàu kinh nghiệm.</li>
+      </ul>
+
+      <h3 class="pethome-subtitle">Tại sao nên chọn Alopet?</h3>
+
+      <ul class="pethome-reason">
+        <li>Đội ngũ nhân viên tận tâm, yêu thương thú cưng</li>
+        <li>Cơ sở vật chất hiện đại, an toàn</li>
+        <li>Giá cả minh bạch – uy tín</li>
+        <li>Cộng đồng dành cho người yêu thú cưng</li>
+      </ul>
+      <h3 class="pethome-subtitle">Liên hệ với chúng tôi ngay hôm nay để được tư vấn và đặt lịch!</h3>
+      <div class="pethome-contact">
+        <p><b>📞 Số điện thoại:</b> 0374626633</p>
+        <p><b>📍 Địa chỉ:</b></p>
+        <p>Cơ sở: Parkcity Hà Đông, Hà Nội</p>
+      </div>
+
+      <p class="pethome-ending">
+        <b>PetHome – Yêu Thương Bằng Cả Trái Tim.</b>
+      </p>
+
+    </div>
+
+  </div>
+</section>
+<!-- ===== PETHOME NEW BANNER (NON-CLICK) ===== -->
+<section class="pethome-static-banner">
+  <div class="container">
+    <img 
+      src="PetHome.png"
+      alt="PetHome – Chăm sóc thú cưng"
+      class="pethome-banner-img"
+    >
+  </div>
+</section>
+
+
+<!-- ================= SHOP PRODUCTS ================= -->
+<section class="shop-products">
+  <div class="container">
+
+    <!-- TIÊU ĐỀ -->
+    <div class="shop-title-area">
+      <h2 class="shop-main-title">Sản phẩm shop đang bán</h2>
+      <div class="shop-decor">
+        <img src="https://cdn-icons-png.flaticon.com/512/616/616408.png">
+        <img src="https://cdn-icons-png.flaticon.com/512/616/616430.png">
+        <img src="https://cdn-icons-png.flaticon.com/512/194/194279.png">
+      </div>
+    </div>
+
+    <!-- TAB -->
+    <div class="shop-tabs">
+      <button class="tab-btn active" data-tab="dog">Thức ăn cho Chó</button>
+      <button class="tab-btn" data-tab="cat">Thức ăn cho Mèo</button>
+    </div>
+
+    <!-- ===== GRID CHÓ ===== -->
+    <div class="product-grid active" id="dog-products">
+
+      <!-- 8 SẢN PHẨM CHÓ -->
+      <div class="product-card">
+        <div class="product-img"><img src="https://alopet.vn/wp-content/uploads/2025/11/sup-thuong-smartheart.jpg"></div>
+        <h3 class="product-name">Súp thưởng SmartHeart cho chó</h3>
+        <p class="product-price">38.000 đ</p>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img"><img src="https://alopet.vn/wp-content/uploads/2025/11/banh-thuong-smartheart-1.webp"></div>
+        <h3 class="product-name">Bánh thưởng SmartHeart 100g</h3>
+        <p class="product-price">21.000 đ</p>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img"><img src="https://alopet.vn/wp-content/uploads/2025/10/pate-smartheart-puppy-cho-cho-con.png"></div>
+        <h3 class="product-name">Pate SmartHeart Puppy 130g</h3>
+        <p class="product-price">28.000 đ</p>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img"><img src="https://alopet.vn/wp-content/uploads/2025/10/Pate-Pedigree-cho-cho-5-e1759981930136.png"></div>
+        <h3 class="product-name">Pate Pedigree 130g</h3>
+        <p class="product-price">20.000 đ</p>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img"><img src="https://tse1.mm.bing.net/th/id/OIP.bVmcoZZVK2u201-pAxp9NgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"></div>
+        <h3 class="product-name">Hạt Royal Canin Mini</h3>
+        <p class="product-price">320.000 đ</p>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img"><img src="https://pethouse.com.vn/wp-content/uploads/2022/10/ganador_d6cc687812ea4badb5d5b09ab918506c_master.jpg"></div>
+        <h3 class="product-name">Hạt Ganador cho chó</h3>
+        <p class="product-price">210.000 đ</p>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img"><img src="https://bizweb.dktcdn.net/thumb/1024x1024/100/362/345/products/d5b264df-ed74-41ad-9d1e-3a676a8969fd-jpeg.jpg?v=1600376309140"></div>
+        <h3 class="product-name">Xương gặm sạch răng</h3>
+        <p class="product-price">45.000 đ</p>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img"><img src="https://tse1.explicit.bing.net/th/id/OIP.t4bEh7g_viEY0QVgJp1diAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"></div>
+        <h3 class="product-name">Snack vị bò cho chó</h3>
+        <p class="product-price">32.000 đ</p>
+      </div>
+
+    </div>
+
+    <!-- ===== GRID MÈO ===== -->
+    <div class="product-grid" id="cat-products">
+
+      <!-- 8 SẢN PHẨM MÈO -->
+      <div class="product-card">
+        <div class="product-img"><img src="https://paddy.vn/cdn/shop/files/pate-meo-whiskas-lon-400g_6f4b037d-9f33-4b57-83a6-98948d3a40cb_1024x1024.png?v=1711532469"></div>
+        <h3 class="product-name">Pate Whiskas cho mèo</h3>
+        <p class="product-price">18.000 đ</p>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img"><img src="https://pethouse.com.vn/wp-content/uploads/2022/11/995476ec0fd304a974d8d4d365bd8200.jpg"></div>
+        <h3 class="product-name">Hạt Whiskas vị cá</h3>
+        <p class="product-price">195.000 đ</p>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img"><img src="https://down-vn.img.susercontent.com/file/vn-11134207-7qukw-lf0y5p29zgwn7c"></div>
+        <h3 class="product-name">Hạt Royal Canin Kitten</h3>
+        <p class="product-price">340.000 đ</p>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img"><img src="https://th.bing.com/th/id/R.b1a2e25b5c4c38bc070b4a23558cfb91?rik=h5k8ipFh0pvtBw&pid=ImgRaw&r=0"></div>
+        <h3 class="product-name">Snack thưởng cho mèo</h3>
+        <p class="product-price">30.000 đ</p>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img"><img src="https://pethouse.com.vn/wp-content/uploads/2022/10/bd1056002b37b1b51447dcbb70e89639.jpg"></div>
+        <h3 class="product-name">Pate Me-O vị cá ngừ</h3>
+        <p class="product-price">16.000 đ</p>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img"><img src="https://tse1.mm.bing.net/th/id/OIP.2V5nZBtQ8SIDGYzFmmNrMQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"></div>
+        <h3 class="product-name">Soup thưởng CIAO</h3>
+        <p class="product-price">28.000 đ</p>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img"><img src="https://tse4.mm.bing.net/th/id/OIP.LUPdmvupfgaS4PlgfmjySgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"></div>
+        <h3 class="product-name">Hạt Reflex cho mèo</h3>
+        <p class="product-price">250.000 đ</p>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img"><img src="https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-loii2zzbgu7n73"></div>
+        <h3 class="product-name">Snack cá khô cho mèo</h3>
+        <p class="product-price">35.000 đ</p>
+      </div>
+
+    </div>
+
+    <a href="san-pham.html" class="view-more-btn">Xem thêm sản phẩm</a>
+
+  </div>
+</section>
+<script>
+  const tabs = document.querySelectorAll(".tab-btn");
+  const dogGrid = document.getElementById("dog-products");
+  const catGrid = document.getElementById("cat-products");
+
+  tabs.forEach(tab => {
+    tab.addEventListener("click", () => {
+
+      tabs.forEach(t => t.classList.remove("active"));
+      tab.classList.add("active");
+
+      if (tab.dataset.tab === "dog") {
+        dogGrid.classList.add("active");
+        catGrid.classList.remove("active");
+      } else {
+        catGrid.classList.add("active");
+        dogGrid.classList.remove("active");
+      }
+    });
+  });
+</script>
+
+
+
+<!-- ===== PETHOME SERVICES BANNER ===== -->
+<section class="pethome-services-banner">
+  <div class="container">
+
+    <!-- TIÊU ĐỀ -->
+    <h2 class="services-title">DỊCH VỤ TẠI PETHOME</h2>
+    <p class="services-subtitle">
+      Chăm sóc thú cưng toàn diện – Yêu thương bằng cả trái tim
+    </p>
+
+    <!-- 3 CỘT DỊCH VỤ -->
+    <div class="services-grid">
+
+      <!-- DỊCH VỤ 1 -->
+      <div class="service-card">
+        <img src="https://top3.vn/uploads/source/OanhOanh/thu-cung/tim-viec-spa-thu-cung.jpg" alt="Spa thú cưng" class="service-img">
+
+        <h3>Spa – Hotel & Food</h3>
+
+        <ul>
+          <li>🐾 Tắm, cắt tỉa tạo kiểu, vệ sinh tai – mắt – móng</li>
+          <li>🐾 Khách sạn sạch sẽ, cao cấp, chăm sóc 24/7</li>
+          <li>🐾 Thức ăn đa dạng, phù hợp từng loài</li>
+          <li>🐾 Dịch vụ tiện ích, đưa đón tận nơi</li>
+        </ul>
+      </div>
+
+      <!-- DỊCH VỤ 2 -->
+      <div class="service-card">
+        <img src="https://top3.vn/uploads/source/thuytran2k/phong-kham-thu-y-chuyen-nghiep(1).jpg" alt="Dịch vụ thú y" class="service-img">
+
+        <h3>Dịch vụ thú y toàn diện</h3>
+
+        <ul>
+          <li>🐾 Khám và điều trị chuyên sâu</li>
+          <li>🐾 Máy móc, trang thiết bị hiện đại</li>
+          <li>🐾 Đội ngũ bác sĩ giàu kinh nghiệm</li>
+          <li>🐾 Tiêm phòng, phẫu thuật, cấp cứu 24/7</li>
+        </ul>
+      </div>
+
+      <!-- DỊCH VỤ 3 -->
+      <div class="service-card">
+        <img src="https://bizweb.dktcdn.net/100/492/990/files/hoa-tang-thu-cung-58a870ec-d4b1-481d-8cdd-7cb643abbf27.jpg?v=1693371588957" alt="Hỏa táng thú cưng" class="service-img">
+
+        <h3>Dịch vụ hỏa táng thú cưng</h3>
+
+        <ul>
+          <li>🐾 Chuyên nghiệp, an toàn, bài bản</li>
+          <li>🐾 Tận tâm, yêu thương, chăm sóc hết mình</li>
+          <li>🐾 Đưa đón tận nơi</li>
+          <li>🐾 Phục vụ 24/7</li>
+        </ul>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- ================= PET ACCESSORIES BANNER ================= -->
+<section class="pet-accessories">
+  <div class="container">
+
+    <h2 class="accessories-title">Phụ kiện cho Thú Cưng</h2>
+
+    <div class="accessories-grid">
+
+      <!-- PRODUCT 1 -->
+      <div class="accessory-card">
+        <div class="accessory-img">
+          <img src="https://miluxinh.com/wp-content/uploads/2022/05/16-vong-deo-co-1.jpg" alt="Vòng cổ cho chó">
+          <div class="quick-view"
+               onclick="openQuickView('https://tse3.mm.bing.net/th/id/OIP._GOCV1hqIamjQXJljGvUkQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3https://miluxinh.com/wp-content/uploads/2022/05/16-vong-deo-co-1.jpg','Vòng cổ cho chó')">
+            Xem nhanh
+          </div>
+        </div>
+        <h3>Vòng cổ cho chó</h3>
+        <p>45.000 đ</p>
+      </div>
+
+      <!-- PRODUCT 2 -->
+      <div class="accessory-card">
+        <div class="accessory-img">
+          <img src="https://down-vn.img.susercontent.com/file/sg-11134211-7qvei-leo44m2dzcxff3" alt="Dây dắt thú cưng">
+          <div class="quick-view"
+               onclick="openQuickView('https://down-vn.img.susercontent.com/file/sg-11134211-7qvei-leo44m2dzcxff3','Dây dắt thú cưng')">
+            Xem nhanh
+          </div>
+        </div>
+        <h3>Dây dắt thú cưng</h3>
+        <p>65.000 đ</p>
+      </div>
+
+      <!-- PRODUCT 3 -->
+      <div class="accessory-card">
+        <div class="accessory-img">
+          <img src="https://down-vn.img.susercontent.com/file/36408c959267c52f40a0ebc098661a34" alt="Bát ăn inox">
+          <div class="quick-view"
+               onclick="openQuickView('https://down-vn.img.susercontent.com/file/36408c959267c52f40a0ebc098661a34','Bát ăn inox')">
+            Xem nhanh
+          </div>
+        </div>
+        <h3>Bát ăn inox</h3>
+        <p>55.000 đ</p>
+      </div>
+
+      <!-- PRODUCT 4 -->
+      <div class="accessory-card">
+        <div class="accessory-img">
+          <img src="https://tse1.explicit.bing.net/th/id/OIP.W8SwuLU58tXt3Kxi0oIoAAHaHc?w=678&h=681&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Đệm nằm thú cưng">
+          <div class="quick-view"
+               onclick="openQuickView('https://tse1.explicit.bing.net/th/id/OIP.W8SwuLU58tXt3Kxi0oIoAAHaHc?w=678&h=681&rs=1&pid=ImgDetMain&o=7&rm=3','Đệm nằm thú cưng')">
+            Xem nhanh
+          </div>
+        </div>
+        <h3>Đệm nằm thú cưng</h3>
+        <p>220.000 đ</p>
+      </div>
+
+      <!-- PRODUCT 5 -->
+      <div class="accessory-card">
+        <div class="accessory-img">
+          <img src="https://sieupet.com/sites/default/files/pictures/images/bong-cao-su-cho-cho-gam.jpg" alt="Đồ chơi bóng cao su">
+          <div class="quick-view"
+               onclick="openQuickView('https://sieupet.com/sites/default/files/pictures/images/bong-cao-su-cho-cho-gam.jpg','Đồ chơi bóng cao su')">
+            Xem nhanh
+          </div>
+        </div>
+        <h3>Đồ chơi bóng cao su</h3>
+        <p>35.000 đ</p>
+      </div>
+
+      <!-- PRODUCT 6 -->
+      <div class="accessory-card">
+        <div class="accessory-img">
+          <img src="https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lv1l37udviexd9" alt="Lược chải lông">
+          <div class="quick-view"
+               onclick="openQuickView('https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lv1l37udviexd9','Lược chải lông')">
+            Xem nhanh
+          </div>
+        </div>
+        <h3>Lược chải lông</h3>
+        <p>40.000 đ</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== QUICK VIEW MODAL ===== -->
+<div id="quickModal" class="quick-modal">
+  <div class="quick-content">
+    <span class="close" onclick="closeQuickView()">×</span>
+
+    <img id="quickImg" alt="">
+    <h3 id="quickName"></h3>
+
+    <div class="quantity">
+      <button onclick="changeQty(-1)">−</button>
+      <input id="qty" value="1">
+      <button onclick="changeQty(1)">+</button>
+    </div>
+
+    <button class="add-cart" onclick="addToCart()">Thêm vào giỏ hàng</button>
+
+  </div>
+</div>
+
+<!--JAVA-->
+<script>
+let cart = [];
+let currentProduct = {};
+
+function openQuickView(img, name) {
+  document.getElementById("quickModal").style.display = "flex";
+  document.getElementById("quickImg").src = img;
+  document.getElementById("quickName").innerText = name;
+  document.getElementById("qty").value = 1;
+  currentProduct = { img, name };
+}
+
+function closeQuickView() {
+  document.getElementById("quickModal").style.display = "none";
+}
+
+function changeQty(n) {
+  const qty = document.getElementById("qty");
+  let val = parseInt(qty.value) + n;
+  if (val < 1) val = 1;
+  qty.value = val;
+}
+
+function addToCart() {
+  const qty = parseInt(document.getElementById("qty").value);
+  const exist = cart.find(i => i.name === currentProduct.name);
+
+  if (exist) {
+    exist.qty += qty;
+  } else {
+    cart.push({ ...currentProduct, qty });
+  }
+
+  renderCart();
+  closeQuickView();
+}
+
+function toggleCart() {
+  const box = document.getElementById("cartDropdown");
+  box.style.display = box.style.display === "block" ? "none" : "block";
+}
+
+function updateQty(index, n) {
+  cart[index].qty += n;
+
+  if (cart[index].qty <= 0) {
+    cart.splice(index, 1);
+  }
+
+  renderCart();
+}
+
+function removeItem(index) {
+  cart.splice(index, 1);
+  renderCart();
+}
+
+function renderCart() {
+  const cartItems = document.getElementById("cartItems");
+  const empty = document.querySelector(".empty-cart");
+  const count = document.querySelector(".cart-count");
+
+  cartItems.innerHTML = "";
+
+  let totalQty = 0;
+
+  if (cart.length === 0) {
+    empty.style.display = "block";
+    count.innerText = 0;
+    return;
+  }
+
+  empty.style.display = "none";
+
+  cart.forEach((item, index) => {
+    totalQty += item.qty;
+
+    cartItems.innerHTML += `
+      <div class="cart-item">
+        <img src="${item.img}">
+        <div class="cart-info">
+          ${item.name}
+        </div>
+        <div class="cart-qty">
+          <button onclick="updateQty(${index}, -1)">−</button>
+          <span>${item.qty}</span>
+          <button onclick="updateQty(${index}, 1)">+</button>
+        </div>
+        <span class="cart-remove" onclick="removeItem(${index})">✕</span>
+      </div>
+    `;
+  });
+
+  count.innerText = totalQty;
+}
+</script>
+
+
+
+<!-- ================= FOOTER BANNER CAM ================= -->
+<section class="footer-orange">
+  <div class="footer-inner">
+
+    <!-- ICON -->
+    <div class="footer-logo">
+      <img src="https://sf-static.upanhlaylink.com/img/image_20260107fbb8f1a61b9bf169a10b05d1d2cc2b61.jpg" alt="Alopet">
+    </div>
+
+    <!-- CONTENT -->
+    <h2 class="footer-title">PetHome</h2>
+
+    <p class="footer-desc">
+      Dịch vụ spa, khách sạn, thú y và chăm sóc thú cưng chuyên nghiệp tại Hà Đông.
+    </p>
+
+    <p class="footer-hotline">
+      📞 Hotline / Zalo: <strong>0374626633</strong>
+    </p>
+
+    <div class="footer-address">
+      <p><strong>📍 Địa chỉ hệ thống:</strong></p>
+      <p>Cơ sở: Parkcity Hà Đông, Hà Nội</p>
+    </div>
+
+    <div class="footer-time">
+      <p><strong>⏰ Giờ làm việc:</strong></p>
+      <p>Từ Thứ 2 đến Chủ Nhật</p>
+      <p>Sáng: 8h30 – 12h | Chiều: 14h – 21h</p>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+<script>
+function toggleUserMenu() {
+  const menu = document.getElementById("userMenu");
+  const currentUser = JSON.parse(localStorage.getItem("currentUser"));
+
+  // ❌ Chưa đăng nhập
+  if (!currentUser) {
+    window.location.href = "login.html";
+    return;
+  }
+
+  // ✅ Đã đăng nhập → render thông tin
+  menu.innerHTML = `
+    <div class="user-info">
+      <img src="https://cdn-icons-png.flaticon.com/512/616/616408.png">
+      <div>
+        <h4>${currentUser.name}</h4>
+        <p>${currentUser.email}</p>
+      </div>
+    </div>
+
+    <div class="user-role">
+      🐾 Khách hàng PetHome
+    </div>
+
+    <button onclick="logout()">Đăng xuất</button>
+  `;
+
+  menu.style.display =
+    menu.style.display === "block" ? "none" : "block";
+}
+
+function logout() {
+  localStorage.removeItem("currentUser");
+  alert("👋 Đã đăng xuất");
+  location.reload();
+}
+
+// Ẩn menu khi click ra ngoài
+document.addEventListener("click", function (e) {
+  const menu = document.getElementById("userMenu");
+  const icon = document.querySelector(".user-icon");
+
+  if (!menu.contains(e.target) && !icon.contains(e.target)) {
+    menu.style.display = "none";
+  }
+});
+</script>
+
+
+</body>
+</html>
